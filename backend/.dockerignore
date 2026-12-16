@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+test
+coverage
+dist
+*.md
+.env
+.env.*
+.DS_Store
+.dependency-cruiser.cjs

@@ -1,0 +1,290 @@
+/* Shared player navigation and home. Keep the booking and account controls independent. */
+:root { --hy-red:#d52c25; --hy-rule:#e9ebef; --hy-muted:#606673; }
+.hy-width { width:min(94%,1360px); margin-inline:auto; color:#161921; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
+.hy-width svg{flex:none}
+.hy-top { backdrop-filter:none; background:#fff; border-bottom:1px solid var(--hy-rule);z-index:32; }
+.hy-bar,.hy-nav,.hy-account,.hy-logo,.hy-account>a,.hy-account .switcher,.hy-intro,.hy-title,.hy-title h2,.hy-title a,.hy-week,.hy-actions,.hy-actions a,.hy-game,.hy-cup,.hy-poster,.hy-agenda-list>a,.hy-search,.hy-links,.hy-venues,.hy-results section>a {display:flex;align-items:center}
+.hy-bar { min-height:70px; gap:clamp(18px,3vw,56px); }
+.hy-logo { flex:none;color:#171e1c;font-size:27px;font-weight:900;letter-spacing:.03em;gap:9px;white-space:nowrap }
+.hy-logo:hover {color:#be241c}
+.hy-nav { flex:1; gap:clamp(15px,2.1vw,34px); font-size:15px; font-weight:650; white-space:nowrap }
+.hy-nav>a,.hy-nav summary {position:relative;display:flex;align-items:center;gap:4px;min-height:69px;}
+.hy-nav [aria-current],.hy-width a:hover,.hy-width summary:hover {color:var(--hy-red)}
+.hy-nav [aria-current]::after {content:"";position:absolute;bottom:0;height:3px;left:0;right:0;background:currentColor;border-radius:4px}
+.hy-width details {position:relative}
+.hy-width summary{cursor:pointer;list-style:none}
+.hy-width summary::-webkit-details-marker{display:none}
+.hy-menu {position:absolute;z-index:15;top:100%;left:0;border-radius:14px;background:#fff;padding:10px;box-shadow:0 12px 40px #15233721;max-height:65vh;overflow:auto;min-width:198px;white-space:nowrap}
+.hy-menu a {display:flex;align-items:center;gap:9px;padding:10px;border-radius:9px;font-weight:550}
+.hy-menu a:hover {background:#fff5f4}
+.hy-menu small {color:var(--hy-muted);font-size:12px}
+.hy-account {margin-left:auto;gap:12px;font-size:14px;font-weight:600;flex:none}
+.hy-account>a {min-width:32px;min-height:44px;justify-content:center}
+.hy-account .switcher {border:none;background:transparent;font-weight:600;gap:8px;padding:0;min-height:44px}
+.hy-account .switcher-name {max-width:105px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.hy-account .avatar {background:#14334a;color:white}
+.hy-account .hy-login {background:var(--hy-red);color:white;padding:0 22px;border-radius:24px;min-height:38px}
+.hy-account .hy-login:hover {background:#b4241e;color:#fff}
+
+.hy-home,.hy-results {display:flex;flex-direction:column;gap:20px;padding-block:26px 54px}
+.hy-home :is(h1,h2,p),.hy-results h1 {margin:0;line-height:1.35}
+.hy-intro {gap:20px}
+.hy-intro h1,.hy-results h1 {font-size:clamp(25px,2.35vw,34px);font-weight:800;letter-spacing:-.035em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.hy-locations summary {display:flex;align-items:center;gap:5px;min-height:44px;font-size:14px;font-weight:600;white-space:nowrap}
+.hy-search {margin-left:auto;flex:none;gap:10px;width:min(41%,540px);background:white;border:1px solid #d6d9df;border-radius:12px;padding:4px 5px 4px 16px;color:var(--hy-muted)}
+.hy-search:focus-within {border-color:#636f7a;box-shadow:0 0 0 3px #253d5514}
+.hy-search input {width:100%;border:0;background:none;font-size:15px;outline:none;color:#161921}
+.hy-search input::placeholder {color:#787d88}
+.hy-search button {flex:none;font-weight:650;color:var(--hy-red);border:none;background:white;font-size:14px;padding:7px 13px;border-radius:8px}
+.hy-search button:hover {background:#fff0ef}
+.hy-box,.hy-actions,.hy-home .sec {background:white;border:1px solid #00000005;border-radius:16px;padding:22px;box-shadow:0 2px 8px #18243704}
+.hy-split {display:grid;grid-template-columns:minmax(0,1.56fr) minmax(0,1fr);gap:20px}
+.hy-lead {height:clamp(300px,23.5vw,350px)}
+.hy-hero {border-radius:17px;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:23px;padding:6% 5% 0;background:#074532 center/cover;color:#fff;}
+.hy-badminton {background-image:url('/sports/ink-badminton.webp')}
+.hy-fencing {background-image:linear-gradient(90deg,#020e22b0,transparent 70%),url('/sports/ink-fencing.webp')}
+.hy-hero h2 {font-size:clamp(40px,4vw,62px);font-weight:900;color:white;font-family:"Songti SC","STSong",serif;letter-spacing:.06em;text-shadow:0 2px 10px #0004}
+.hy-hero a {background:#fff;color:#131d20;display:flex;gap:20px;align-items:center;font-size:17px;line-height:1.2;padding:12px 22px;border-radius:11px;font-weight:750}
+.hy-hero a span {font:23px/1 system-ui}
+.hy-hero>div {position:absolute;bottom:7px;left:5%;display:flex}
+.hy-hero button {background:none;border:0;padding:0 4px;min-height:42px;min-width:32px}
+.hy-hero button:after {content:'';display:block;height:4px;border-radius:4px;background:#ffffff73}
+.hy-hero button[aria-pressed=true]:after {background:white}
+.hy-hero :focus-visible {outline:3px solid white}
+.hy-title {gap:16px;margin-bottom:16px}
+.hy-title h2,.hy-home h2:not(.hy-hero h2) {font-size:clamp(18px,1.52vw,23px);font-weight:750}
+.hy-title h2 {gap:8px;margin-right:auto}
+.hy-title h2 svg {color:var(--hy-red)}
+.hy-title a {gap:2px;font-size:14px;color:var(--hy-muted);white-space:nowrap;min-height:30px}
+.hy-title .hy-create {color:var(--hy-red);font-weight:650}
+.hy-agenda {display:flex;flex-direction:column;min-height:0;padding:20px 24px 12px}
+.hy-agenda .hy-title {margin-bottom:9px}
+.hy-agenda h2 svg {color:inherit}
+.hy-week {gap:6px;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--hy-rule)}
+.hy-week button {border:0;background:none;border-radius:25px;width:44px;min-height:59px;line-height:1.4;position:relative;padding:5px 0 9px}
+.hy-week button:hover {background:#f2f5f7}
+.hy-week button[aria-pressed=true] {color:white;background:var(--hy-red)}
+.hy-week small {display:block;font-size:12px}
+.hy-week b {font-size:17px}
+.hy-week [data-busy=true]::after {content:'';width:4px;height:4px;position:absolute;border-radius:50%;bottom:5px;background:var(--hy-red);left:calc(50% - 2px)}
+.hy-week [aria-pressed=true]::after {background:white}
+.hy-agenda-list {overflow:auto;scrollbar-width:thin;flex:1;min-height:0}
+.hy-agenda-list>a {gap:13px;padding:12px 1px;min-height:46%}
+.hy-agenda-list>a+a,.hy-game+.hy-game,.hy-cup+.hy-cup {border-top:1px solid var(--hy-rule)}
+.hy-agenda-list div,.hy-game div,.hy-cup div,.hy-poster div {flex:1}
+.hy-home :is(.hy-game,.hy-cup,.hy-poster,.hy-agenda-list) :is(b,small) {display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.hy-home :is(.hy-game,.hy-cup,.hy-agenda-list) small,.hy-home p,.hy-results p {font-size:14px;color:var(--hy-muted);margin-top:4px}
+.hy-agenda-list p {margin:23px 0}
+.hy-agenda-list p a {color:var(--hy-red)}
+.hy-icon {display:grid;place-items:center;width:36px;height:36px;flex:none;color:#1b2926}
+.hy-agenda .hy-icon {color:#9e3226}
+.hy-actions [data-action=all] {order:-2}
+.hy-actions [data-action=gear] {order:-1}
+.hy-actions {padding:17px 5px;justify-content:space-evenly}
+.hy-actions a {gap:10px;flex:1;justify-content:center;position:relative;font-weight:700;font-size:16px}
+.hy-actions a:not([data-action=all]):before {content:'';position:absolute;left:0;height:25px;border-left:1px solid var(--hy-rule)}
+.hy-actions .hy-icon {transition:transform .17s}
+.hy-actions a:hover i {transform:translateY(-2px)}
+.hy-game,.hy-cup,.hy-poster {gap:14px}
+.hy-game {padding:12px 0}
+.hy-game:nth-child(2) {padding-top:0}
+.hy-game:last-child,.hy-cup:last-child {padding-bottom:0}
+.hy-thumb {width:84px;height:60px;border-radius:5px;flex:none;background:#183b33 center/cover}
+.hy-thumb.badminton {background-image:url('/sports/hall.webp')}
+.hy-game:nth-child(3) .hy-thumb.badminton {background-image:url('/sports/kit.webp')}
+.hy-game:nth-child(4) .hy-thumb.badminton {background-image:url('/sports/ink-badminton.webp');background-position:76% center}
+.hy-thumb.fencing {background-image:url('/sports/ink-fencing.webp');background-position:76% center}
+.hy-game strong,.hy-cup strong,.hy-poster strong {font-size:13px;white-space:nowrap;flex:none}
+.hy-game strong {border:1px solid var(--hy-red);color:var(--hy-red);padding:5px 15px;border-radius:8px}
+.hy-game:hover strong {background:var(--hy-red);color:white}
+.hy-poster {border-radius:12px;color:white;padding:18px;min-height:132px;align-items:end;background:linear-gradient(0deg,#01112df2,transparent 105%),url('/sports/kit.webp') center/cover}
+.hy-poster.fencing {background-image:linear-gradient(0deg,#01112df2,transparent 105%),url('/sports/ink-fencing.webp')}
+.hy-poster b {font-size:20px}
+.hy-poster strong {border-radius:6px;padding:4px 9px;background:white;color:#15253d}
+.hy-poster:hover {color:white!important;box-shadow:0 4px 12px #0b264638}
+.hy-cup {padding:10px 0}
+.hy-cup strong {color:#096a4a}
+.hy-venues {gap:12px;align-items:stretch;flex-wrap:wrap}
+.hy-venues article {flex:1 1 195px;display:flex;flex-direction:column;gap:6px;padding:17px;border-radius:12px;background:#f5f7fa}
+.hy-venues article a~a {font-size:14px;color:var(--hy-muted)}
+.hy-links {gap:10px;flex-wrap:wrap;margin-top:14px}
+.hy-links a {display:block;padding:9px 15px;border-radius:9px;background:#f5f6f8;font-size:14px}
+.hy-sports {display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr))}
+.hy-sports .green {background:#064539;color:white}
+.hy-sports .navy {background:#122743;color:white}
+.hy-sports .hy-title :is(a,svg) {color:white}
+.hy-sports .hy-links a {background:#ffffff19}
+.hy-sports a:hover {background:#fff;color:#121c29}
+.hy-tonight {display:flex;gap:20px;align-items:center}
+.hy-tonight .cols3 {display:block;flex:1}
+.hy-home .band,.hy-home .sec {margin:0}
+.hy-results {max-width:900px}
+.hy-results form {width:100%}
+.hy-results section>a {gap:18px;padding:14px 0;border-bottom:1px solid var(--hy-rule)}
+.hy-results small {color:var(--hy-muted);width:95px;flex:none}
+.hy-results a span {margin-left:auto}
+@media(max-width:1180px){
+  .hy-bar,.hy-nav {gap:16px}
+  .hy-nav {font-size:14px}
+  .hy-account {gap:7px}
+  .hy-account .switcher-name {max-width:68px}
+  .hy-actions a {font-size:14px;gap:6px}
+  .hy-actions .hy-icon {height:37px;width:37px}
+  .hy-hero h2 {font-size:30px}
+  .hy-box {padding:17px}
+  .hy-split {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px}
+  .hy-thumb {width:65px}
+  .hy-game {gap:10px}
+}
+@media(max-width:1030px), (max-width:1250px) and (min-width:861px) {
+  html[lang=en] .hy-account .switcher-name {display:none}
+  html[lang=en] .hy-nav {gap:11px;font-size:13px}
+  html[lang=en] .hy-actions a {flex-direction:column;font-size:13px}
+}
+@media(max-width:1030px) {
+  .hy-logo {font-size:21px}
+  .hy-logo svg {width:32px;height:32px}
+  .hy-nav {gap:12px;font-size:13px}
+  .hy-account .switcher-name {display:none}
+  .hy-actions a {flex-direction:column}
+  .hy-split {grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+  .hy-game>small {display:none!important}
+  .hy-agenda-list>a {gap:8px}
+  .hy-intro h1 {font-size:24px}
+}
+@media(max-width:860px) {
+  .hy-bar {min-height:58px}
+  .hy-nav {display:none}
+  .hy-account .switcher-name {display:block;max-width:100px}
+  .hy-account .hy-me {display:none}
+  .hy-logo {font-size:22px}
+  body:has(.hy-home) {background:#fff}
+  .hy-top:has(+main .hy-home) {border:0}
+  .hy-home {gap:18px;padding-top:0}
+  .hy-home>.hy-lead {display:contents}
+  .hy-home .hy-intro {order:-5}
+  .hy-home .hy-hero {order:-4}
+  .hy-home .hy-actions {order:-3}
+  .hy-home[data-guest=true]>.hy-split:not(.hy-lead):has(.hy-game) {order:-2}
+  .hy-home .hy-box:not([data-photo]),.hy-home .sec,.hy-home .hy-actions {
+    border:none;box-shadow:none;border-radius:0;padding:0;
+  }
+  .hy-home .hy-actions {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 0}
+  .hy-actions a[data-action] {gap:4px;order:0;font-size:15px;min-height:56px;flex-direction:column}
+  .hy-actions a:not([data-action=all]):before {display:none}
+  .hy-actions a:is([data-action=gear],[data-action=all],[data-action=advisor],[data-action=venue]) {
+    order:1;min-height:44px;font-size:14px;font-weight:500;color:#434745;background:#f5f6f5;
+  }
+  .hy-actions a:is([data-action=gear],[data-action=all],[data-action=advisor],[data-action=venue]) i {display:none}
+  .hy-actions .hy-icon svg {width:30px;height:30px}
+  .hy-home .hy-title h2 svg {display:none}
+  .hy-home .hy-search {background:#f4f5f5;border:0;border-radius:8px}
+  .hy-home .hy-search button {background:transparent;color:#242925}
+  .hy-home .hy-split:not(.hy-lead) {gap:26px}
+  .hy-home .hy-agenda {padding-block:16px;border-block:1px solid var(--hy-rule)}
+  .hy-home .hy-game strong {border-radius:5px}
+  .hy-home .hy-hero {border-radius:9px}
+  .hy-home .hy-hero a {border-radius:4px}
+  .hy-home .hy-game>div,.hy-agenda-list>a>div,.hy-poster>div,.hy-cup>div {min-width:0}
+  .hy-home .hy-game b {font-size:16px}
+  .hy-home .hy-thumb {width:63px;height:63px}
+  .hy-home .hy-title {margin-bottom:14px}
+  .hy-home .hy-title h2 {font-size:20px}
+  .hy-home .hy-hero h2 {transform:none}
+  .hy-home .hy-hero {padding-top:0}
+  .hy-home .hy-hero>div {left:auto;right:9px;bottom:0}
+  .hy-home .hy-intro {gap:10px}
+  .hy-home .hy-actions a {text-align:center}
+  html[lang=en] .hy-home .hy-actions a {font-size:13px}
+  .hy-intro h1 {display:none}
+  .hy-search {width:auto;flex:1;min-width:0}
+  .hy-lead {height:auto}
+  .hy-split {grid-template-columns:1fr}
+  .hy-agenda {max-height:315px}
+  .hy-agenda-list {flex:auto;max-height:166px}
+  .hy-hero {min-height:230px}
+  .hy-game>small {display:block!important}
+  .hy-home,.hy-results {padding-bottom:88px}
+  .hy-week button {width:43px}
+  .hy-search input {font-size:16px}
+}
+@media(max-width:600px){
+  .hy-width {width:calc(100% - 28px)}
+  .hy-account {gap:5px}
+  .hy-account .switcher-name {display:none}
+  .hy-account .switcher {gap:3px}
+  .hy-account .hy-login {padding:0 14px}
+  .hy-intro {gap:7px}
+  .hy-search {gap:6px;padding-left:9px}
+  .hy-search button {padding-inline:6px}
+  .hy-search input::placeholder {font-size:13px}
+  .hy-locations summary {font-size:13px;gap:2px}
+  .hy-hero {min-height:clamp(160px,44vw,254px);gap:15px;padding:0 18px}
+  .hy-hero h2 {font-size:clamp(19px,5.2vw,26px);max-width:60%}
+  .hy-hero a {font-size:13px;padding:8px 11px;gap:10px;border-radius:8px}
+  .hy-hero a span {font-size:18px}
+  .hy-hero>div {bottom:0;left:auto;right:8px}
+  .hy-box {padding:14px}
+  .hy-title {gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .hy-title a {font-size:13px}
+  .hy-title h2 {gap:5px}
+  .hy-title h2 svg {width:19px}
+  .hy-week {gap:3px}
+  .hy-agenda-list>a {padding:10px 0}
+  .hy-agenda-list>b,.hy-game b,.hy-agenda-list b {font-size:15px}
+  .hy-game {gap:9px}
+  .hy-game>small {display:none!important}
+  .hy-game div small {white-space:normal!important;font-size:12px!important}
+  .hy-game strong {padding:6px 9px}
+  .hy-cup,.hy-poster {gap:6px}
+  .hy-poster {padding:12px}
+  .hy-poster b {font-size:17px}
+  .hy-sports {gap:14px}
+  .hy-tonight {display:block}
+  .hy-results section>a {gap:8px}
+  .hy-results small {width:65px}
+}
+@media(prefers-reduced-motion: reduce) {
+  .hy-actions .hy-icon {transition:none}
+}
+.hy-day-links {border-top:1px solid var(--hy-rule);display:flex;justify-content:space-between;align-items:center;min-height:38px;color:var(--hy-muted);font-size:13px}
+.hy-day-links a {font-weight:600;color:#18604f}
+
+[data-photo=badminton] {--poster:url('/sports/ink-badminton.webp')}
+[data-photo=fencing] {--poster:url('/sports/ink-fencing.webp')}
+[data-photo=equipment] {--poster:url('/sports/kit.webp')}
+[data-photo=hall] {--poster:url('/sports/hall.webp')}
+:is(.hubh,.duoc,.hy-box,.fhead,.sh)[data-photo] {
+  background-image:linear-gradient(90deg,#061411c7, #0714112e 78%),var(--poster)!important;
+  background-size:cover;background-position:center 42%;color:white;
+}
+.hy-sports .hy-links a {background:#07161194;border:1px solid #ffffff6b}
+.hy-sports .hy-links a:hover {background:white;color:#102620}
+.sh:is(.discovery-head,.equipment-head),.fhead[data-photo] {
+  padding:24px;border-radius:10px;background-color:#16241f;min-height:135px;align-items:center;
+}
+.sh[data-photo] :is(p,h2) {color:white}
+.sh.discovery-head[data-photo] a.btn, .sh[data-photo] .btn {color:#15201b!important;background:white;border:0;flex:none}
+.fhead[data-photo] .si {display:none}
+@media(max-width:600px){
+  .sh:is(.discovery-head,.equipment-head),.fhead[data-photo] {padding:15px;min-height:110px}
+  .hy-home .hy-agenda-list{max-height:142px}
+  .hy-home .hy-hero h2 {font-size:clamp(30px,8vw,42px)}
+  html[lang=en] .hy-home .hy-hero h2 {font-size:clamp(19px,5.5vw,27px);letter-spacing:0}
+}
+
+.duo .duoc[data-photo] {
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  width:100%;min-width:0;min-height:140px;aspect-ratio:2.4;gap:12px;border-radius:10px;
+}
+.duo .duoc[data-photo] h3 {margin:0;font:700 clamp(28px,3vw,44px)/1.2 "Songti SC",STSong,serif}
+.duo .duoc[data-photo] span {font-size:14px}
+.hubh[data-photo] .htabs {background:#06141b8c}
+.hubh[data-photo] p {color:white;text-shadow:0 1px 4px #000}
+.hy-top + .quicknav {gap:2px;padding:0 10px}
+.hy-top + .quicknav a {background:white;color:#373c40;font-weight:500;border-radius:0}
+.hy-top + .quicknav a.on {color:var(--hy-red);box-shadow:inset 0 -2px var(--hy-red)}
+@media(max-width:600px) {
+  .duo .duoc[data-photo] {min-height:0;aspect-ratio:2.15;padding:18px}
+  .hubh[data-photo] p {max-width:56%}
+}

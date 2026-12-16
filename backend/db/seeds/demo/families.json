@@ -1,0 +1,46 @@
+[
+  {
+    "id": "lin",
+    "name": "林家",
+    "synthetic": true,
+    "points": 12860,
+    "members": [
+      {
+        "key": "A",
+        "name": "林子涵",
+        "role": "child",
+        "managedBy": "王女士",
+        "age": 12,
+        "sex": "女",
+        "sport": "fencing",
+        "memberCode": "SH-2014-0371",
+        "weapon": "foil",
+        "hand": "左手",
+        "heightCm": 152,
+        "weightKg": 40,
+        "years": "练剑2年",
+        "frequency": "每周3次",
+        "level": "市级青少年赛事"
+      },
+      {
+        "key": "P",
+        "name": "林先生",
+        "role": "guardian",
+        "age": 42,
+        "sex": "男",
+        "sport": "badminton",
+        "memberCode": "SH-1984-2206",
+        "hand": "右手",
+        "heightCm": 176,
+        "weightKg": 75,
+        "years": "球龄 6 年",
+        "frequency": "每周 3 次",
+        "level": "业余 3 级",
+        "playStyle": "双打 · 后场进攻",
+        "stringTensionLbs": 26,
+        "mainRacket": "Astrox 88D Pro",
+        "homeVenue": "静安羽毛球馆"
+      }
+    ]
+  }
+]

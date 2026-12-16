@@ -1,0 +1,10 @@
+export const OBJECT_STORAGE = Symbol('OBJECT_STORAGE');
+export const SMS_SENDER = Symbol('SMS_SENDER');
+export const PAYMENT_PROVIDER = Symbol('PAYMENT_PROVIDER');
+export const PUSH_SENDER = Symbol('PUSH_SENDER');
+export const MODERATION_PROVIDER = Symbol('MODERATION_PROVIDER');
+export const LLM_CLIENT = Symbol('LLM_CLIENT');
+export const MAPS_CLIENT = Symbol('MAPS_CLIENT');
+export const SECRETS_PROVIDER = Symbol('SECRETS_PROVIDER');
+export const FIELD_ENCRYPTION = Symbol('FIELD_ENCRYPTION');
+export const COURIER_PROVIDER = Symbol('COURIER_PROVIDER');

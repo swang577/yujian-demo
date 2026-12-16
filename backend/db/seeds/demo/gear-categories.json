@@ -1,0 +1,282 @@
+[
+  {
+    "id": "jacket",
+    "sport": "fencing",
+    "name": "击剑服",
+    "group": "cloth",
+    "dimensions": [
+      "防护",
+      "灵活",
+      "透气",
+      "轻量",
+      "合身",
+      "耐用"
+    ]
+  },
+  {
+    "id": "knick",
+    "sport": "fencing",
+    "name": "击剑裤",
+    "group": "cloth",
+    "dimensions": [
+      "防护",
+      "灵活",
+      "透气",
+      "轻量",
+      "合身",
+      "耐用"
+    ]
+  },
+  {
+    "id": "plast",
+    "sport": "fencing",
+    "name": "护衣",
+    "group": "cloth",
+    "dimensions": [
+      "防护",
+      "灵活",
+      "透气",
+      "轻量",
+      "合身",
+      "耐用"
+    ]
+  },
+  {
+    "id": "chest",
+    "sport": "fencing",
+    "name": "护胸",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "mask",
+    "sport": "fencing",
+    "name": "面罩",
+    "group": "mask",
+    "dimensions": [
+      "防护",
+      "视野",
+      "透气",
+      "轻量",
+      "佩戴",
+      "耐用"
+    ]
+  },
+  {
+    "id": "glove",
+    "sport": "fencing",
+    "name": "手套",
+    "group": "cloth",
+    "dimensions": [
+      "防护",
+      "灵活",
+      "透气",
+      "轻量",
+      "合身",
+      "耐用"
+    ]
+  },
+  {
+    "id": "weapon",
+    "sport": "fencing",
+    "name": "剑",
+    "group": "weapon",
+    "dimensions": [
+      "手感",
+      "平衡",
+      "弹性",
+      "耐用",
+      "易维护",
+      "性价比"
+    ]
+  },
+  {
+    "id": "cord",
+    "sport": "fencing",
+    "name": "手线",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "mcord",
+    "sport": "fencing",
+    "name": "面罩线",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "lame",
+    "sport": "fencing",
+    "name": "金属衣",
+    "group": "cloth",
+    "dimensions": [
+      "防护",
+      "灵活",
+      "透气",
+      "轻量",
+      "合身",
+      "耐用"
+    ]
+  },
+  {
+    "id": "cuff",
+    "sport": "fencing",
+    "name": "导电护袖",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "shoe",
+    "sport": "fencing",
+    "name": "击剑鞋",
+    "group": "shoe",
+    "dimensions": [
+      "抓地",
+      "稳定",
+      "缓震",
+      "轻量",
+      "包裹",
+      "耐用"
+    ]
+  },
+  {
+    "id": "sock",
+    "sport": "fencing",
+    "name": "长袜",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "bag",
+    "sport": "fencing",
+    "name": "剑包",
+    "group": "acc",
+    "dimensions": [
+      "可靠",
+      "耐用",
+      "易用",
+      "轻量",
+      "兼容",
+      "性价比"
+    ]
+  },
+  {
+    "id": "badminton-器材",
+    "sport": "badminton",
+    "name": "器材",
+    "group": "器材",
+    "dimensions": [
+      "进攻",
+      "速度",
+      "控制",
+      "容错",
+      "耐用",
+      "性价比"
+    ]
+  },
+  {
+    "id": "badminton-鞋",
+    "sport": "badminton",
+    "name": "鞋",
+    "group": "鞋",
+    "dimensions": []
+  },
+  {
+    "id": "badminton-配件",
+    "sport": "badminton",
+    "name": "配件",
+    "group": "配件",
+    "dimensions": []
+  },
+  {
+    "id": "badminton-服装",
+    "sport": "badminton",
+    "name": "服装",
+    "group": "服装",
+    "dimensions": []
+  },
+  {
+    "id": "badminton-护具",
+    "sport": "badminton",
+    "name": "护具",
+    "group": "护具",
+    "dimensions": []
+  },
+  {
+    "id": "general-恢复",
+    "sport": "general",
+    "name": "恢复",
+    "group": "恢复",
+    "dimensions": []
+  },
+  {
+    "id": "general-智能",
+    "sport": "general",
+    "name": "智能",
+    "group": "智能",
+    "dimensions": []
+  },
+  {
+    "id": "general-营养",
+    "sport": "general",
+    "name": "营养",
+    "group": "营养",
+    "dimensions": []
+  },
+  {
+    "id": "general-服装",
+    "sport": "general",
+    "name": "服装",
+    "group": "服装",
+    "dimensions": []
+  },
+  {
+    "id": "general-配件",
+    "sport": "general",
+    "name": "配件",
+    "group": "配件",
+    "dimensions": []
+  },
+  {
+    "id": "general-护具",
+    "sport": "general",
+    "name": "护具",
+    "group": "护具",
+    "dimensions": []
+  }
+]

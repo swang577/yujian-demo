@@ -1,0 +1,225 @@
+name: aiyundong
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg16
+    environment:
+      POSTGRES_USER: aiyundong
+      POSTGRES_PASSWORD: local-dev-only
+      POSTGRES_DB: aiyundong
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "aiyundong", "-d", "aiyundong"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 5s
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7.4.12-alpine
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  localstack:
+    image: localstack/localstack:4.14.0
+    ports:
+      - "${LOCALSTACK_PORT:-4566}:4566"
+    environment:
+      SERVICES: s3,secretsmanager,kms
+      DEBUG: "0"
+      AWS_DEFAULT_REGION: us-east-1
+      LOCALSTACK_HOST: localhost.localstack.cloud:4566
+      GATEWAY_LISTEN: 0.0.0.0:4566
+    volumes:
+      - localstack_data:/var/lib/localstack
+      - ./localstack/init/ready.d:/etc/localstack/init/ready.d
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/bin/sh",
+          "-c",
+          "curl -fsS http://127.0.0.1:4566/_localstack/health >/dev/null && awslocal s3api head-bucket --bucket aiyundong-local >/dev/null && awslocal secretsmanager describe-secret --secret-id aiyundong/local/app >/dev/null && awslocal kms describe-key --key-id alias/aiyundong-local >/dev/null",
+        ]
+      interval: 5s
+      timeout: 15s
+      retries: 30
+      start_period: 15s
+
+  mailpit:
+    image: axllent/mailpit:v1.34.1
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+    healthcheck:
+      test: ["CMD", "/mailpit", "readyz"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 3s
+
+  china-mock:
+    profiles: ["mocks"]
+    image: ${CHINA_MOCK_IMAGE:-ghcr.io/aiyundong/china-mock:sandbox}
+    build:
+      context: ./mocks/china-mock
+    ports:
+      - "127.0.0.1:${CHINA_MOCK_PORT:-4600}:4600"
+    # MOCK_PAY_SECRET comes from the backend's env file: the two must match or no payment is confirmed.
+    env_file:
+      - path: config/environments/local.env
+        required: false
+    environment:
+      PORT: "4600"
+      PUBLIC_BASE_URL: http://127.0.0.1:${CHINA_MOCK_PORT:-4600}
+      MODERATION_BLOCKLIST: "测试违禁,违禁词,blockedword"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:4600/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+  llm-mock:
+    profiles: ["mocks"]
+    image: ${LLM_MOCK_IMAGE:-ghcr.io/aiyundong/llm-mock:sandbox}
+    build:
+      context: ./mocks/llm-mock
+    ports:
+      - "127.0.0.1:${LLM_MOCK_PORT:-4700}:4700"
+    environment:
+      PORT: "4700"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:4700/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+  ollama:
+    profiles: ["ollama"]
+    image: ollama/ollama:0.40.21
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+
+  ollama-pull:
+    profiles: ["ollama"]
+    image: ollama/ollama:0.40.21
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull", "qwen2.5:0.5b"]
+    restart: "no"
+
+  backend-migrate:
+    profiles: ["apps"]
+    image: ${BACKEND_IMAGE:-ghcr.io/aiyundong/backend:sandbox}
+    env_file:
+      - path: config/environments/local.env
+        required: true
+    command: ["node", "dist/migrate.js"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    profiles: ["apps"]
+    image: ${BACKEND_IMAGE:-ghcr.io/aiyundong/backend:sandbox}
+    env_file:
+      - path: config/environments/local.env
+        required: true
+    environment:
+      PORT: "8080"
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+    depends_on:
+      backend-migrate:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      localstack:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  web-merchant:
+    profiles: ["apps"]
+    image: ${WEB_MERCHANT_IMAGE:-ghcr.io/aiyundong/web-merchant:sandbox}
+    environment:
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      BACKEND_URL: http://backend:8080
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  web-admin:
+    profiles: ["apps"]
+    image: ${WEB_ADMIN_IMAGE:-ghcr.io/aiyundong/web-admin:sandbox}
+    environment:
+      PORT: "3001"
+      HOSTNAME: "0.0.0.0"
+      BACKEND_URL: http://backend:8080
+    ports:
+      - "3001:3001"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+volumes:
+  postgres_data:
+  localstack_data:
+  ollama_data:

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "trial",
+    "kind": "lesson",
+    "club": "剑道击剑俱乐部",
+    "sport": "fencing",
+    "name": "体验课",
+    "priceCny": 198,
+    "summary": "1 课时 · 平台引流"
+  },
+  {
+    "id": "pack-20",
+    "kind": "lesson",
+    "club": "剑道击剑俱乐部",
+    "sport": "fencing",
+    "name": "20 课时",
+    "priceCny": 5600,
+    "summary": "¥280/课时"
+  },
+  {
+    "id": "pack-48",
+    "kind": "lesson",
+    "club": "剑道击剑俱乐部",
+    "sport": "fencing",
+    "name": "48 课时",
+    "priceCny": 12480,
+    "summary": "¥260/课时"
+  },
+  {
+    "id": "comp-quarter",
+    "kind": "lesson",
+    "club": "剑道击剑俱乐部",
+    "sport": "fencing",
+    "name": "竞赛班 · 季度",
+    "priceCny": 9800,
+    "summary": "含 2 次比赛带队"
+  },
+  {
+    "id": "rent-fencing-starter",
+    "kind": "rental",
+    "sport": "fencing",
+    "name": "击剑新手体验套装",
+    "priceLabel": "¥199/月",
+    "summary": "面罩、上衣、护衣、裤子、手套、剑，租满3个月可抵扣购买"
+  },
+  {
+    "id": "rent-badminton-demo",
+    "kind": "rental",
+    "sport": "badminton",
+    "name": "球拍试打",
+    "priceLabel": "¥20/次",
+    "summary": "任选 3 支热门球拍试打，买拍可抵扣"
+  },
+  {
+    "id": "activity-winter-camp",
+    "kind": "activity",
+    "sport": "fencing",
+    "name": "寒假击剑集训营",
+    "schedule": "1月20日–2月5日",
+    "venue": "剑道击剑馆"
+  },
+  {
+    "id": "activity-fencing-day",
+    "kind": "activity",
+    "sport": "fencing",
+    "name": "击剑体验日",
+    "schedule": "每周日",
+    "venue": "剑道击剑馆"
+  },
+  {
+    "id": "activity-badminton-camp",
+    "kind": "activity",
+    "sport": "badminton",
+    "name": "羽毛球新手训练营（8 课时）",
+    "schedule": "每周六",
+    "venue": "静安羽毛球馆"
+  }
+]

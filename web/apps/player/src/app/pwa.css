@@ -1,0 +1,55 @@
+/* Installed-app safe areas, phone tap targets and the install hint. */
+body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+.hy-top { padding-top: env(safe-area-inset-top); }
+
+.install-hint { display: none; }
+
+@media (max-width: 860px) {
+  body { padding-bottom: calc(72px + var(--safe-b)); }
+  .mnav { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+
+  /* iOS zooms the page when a focused field is under 16px. */
+  input, select, textarea { font-size: 16px !important; }
+
+  .hy-logo, .hy-search input, .hy-search button { min-height: 44px; }
+  .crumb { padding-block: 6px 0; }
+  .crumb a, footer a, body .hy-day-links a, body .hy-title a, .hy-venues a, .chips a, .chips button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .hy-home .hy-hero a { min-height: 44px; }
+
+  .install-hint {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: fixed;
+    left: calc(12px + env(safe-area-inset-left));
+    right: calc(12px + env(safe-area-inset-right));
+    bottom: calc(var(--tabbar-h) + var(--safe-b) + 16px);
+    z-index: 25;
+    padding: 8px 4px 8px 14px;
+    border-radius: 14px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 14px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.2);
+  }
+  .install-hint p { flex: 1; min-width: 0; margin: 0; }
+  .install-hint button {
+    flex: none;
+    min-height: 44px;
+    min-width: 44px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  .install-hint .install-go { padding: 0 16px; background: #fff; color: var(--ink); font-weight: 700; }
+  .install-close { font-size: 22px !important; }
+}

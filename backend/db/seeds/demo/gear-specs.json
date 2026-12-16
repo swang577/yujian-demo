@@ -1,0 +1,890 @@
+{
+  "fieldSchemas": {
+    "fencing": [
+      {
+        "name": "剑种",
+        "type": "枚举",
+        "example": "花剑 / 重剑 / 佩剑",
+        "source": "用户档案"
+      },
+      {
+        "name": "持剑手",
+        "type": "枚举",
+        "example": "左手 / 右手",
+        "source": "用户档案"
+      },
+      {
+        "name": "防护等级",
+        "type": "数值(N)",
+        "example": "350 / 800 / 1600",
+        "source": "品牌参数 + FIE 认证"
+      },
+      {
+        "name": "左右手版本",
+        "type": "布尔",
+        "example": "是",
+        "source": "品牌参数"
+      },
+      {
+        "name": "适用剑种",
+        "type": "多选",
+        "example": "花剑、佩剑",
+        "source": "专家标注"
+      },
+      {
+        "name": "导电检测周期",
+        "type": "月",
+        "example": "3",
+        "source": "专家整理"
+      },
+      {
+        "name": "赛事要求",
+        "type": "规则",
+        "example": "U14 区域赛：800N",
+        "source": "赛事规程"
+      }
+    ],
+    "badminton": [
+      {
+        "name": "业余等级",
+        "type": "枚举",
+        "example": "1–5 级",
+        "source": "约球评分 + 教练评估"
+      },
+      {
+        "name": "打法",
+        "type": "枚举",
+        "example": "进攻 / 均衡 / 速度 / 防守",
+        "source": "用户档案"
+      },
+      {
+        "name": "持拍手",
+        "type": "枚举",
+        "example": "左手 / 右手",
+        "source": "用户档案"
+      },
+      {
+        "name": "球拍重量",
+        "type": "枚举",
+        "example": "3U / 4U / 5U",
+        "source": "品牌参数"
+      },
+      {
+        "name": "平衡点",
+        "type": "mm",
+        "example": "295（头重）",
+        "source": "品牌参数"
+      },
+      {
+        "name": "中杆硬度",
+        "type": "枚举",
+        "example": "硬 / 中 / 软",
+        "source": "品牌参数"
+      },
+      {
+        "name": "最高磅数",
+        "type": "磅",
+        "example": "28",
+        "source": "品牌参数"
+      },
+      {
+        "name": "球线特性",
+        "type": "评分",
+        "example": "弹性 / 控球 / 耐打 / 音色",
+        "source": "专家测评"
+      },
+      {
+        "name": "场地空闲",
+        "type": "实时",
+        "example": "19:00 · 3 号场",
+        "source": "场馆后台"
+      }
+    ]
+  },
+  "products": [
+    {
+      "productId": "lp_apex",
+      "sport": "fencing",
+      "category": "jacket",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 800,
+      "handed": true,
+      "ratings": {
+        "防护": 95,
+        "灵活": 90,
+        "透气": 82,
+        "轻量": 80,
+        "合身": 90,
+        "耐用": 86
+      },
+      "spec": "FIE 800N · 弹力面料 · 左右手版"
+    },
+    {
+      "productId": "as_eco",
+      "sport": "fencing",
+      "category": "jacket",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 800,
+      "handed": true,
+      "ratings": {
+        "防护": 95,
+        "灵活": 74,
+        "透气": 70,
+        "轻量": 70,
+        "合身": 84,
+        "耐用": 93
+      },
+      "spec": "FIE 800N · 耐磨面料 · 左右手版"
+    },
+    {
+      "productId": "pbt_800",
+      "sport": "fencing",
+      "category": "jacket",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 800,
+      "handed": true,
+      "ratings": {
+        "防护": 95,
+        "灵活": 76,
+        "透气": 74,
+        "轻量": 72,
+        "合身": 80,
+        "耐用": 86
+      },
+      "spec": "FIE 800N · 宽松版型 · 左右手版"
+    },
+    {
+      "productId": "uh_350",
+      "sport": "fencing",
+      "category": "jacket",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 350,
+      "handed": true,
+      "ratings": {
+        "防护": 70,
+        "灵活": 82,
+        "透气": 86,
+        "轻量": 86,
+        "合身": 80,
+        "耐用": 78
+      },
+      "spec": "350N · 训练用 · 左右手版"
+    },
+    {
+      "productId": "as_kn",
+      "sport": "fencing",
+      "category": "knick",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 800,
+      "handed": false,
+      "ratings": {
+        "防护": 95,
+        "灵活": 78,
+        "透气": 72,
+        "轻量": 72,
+        "合身": 84,
+        "耐用": 92
+      },
+      "spec": "FIE 800N · 背带款"
+    },
+    {
+      "productId": "uh_kn",
+      "sport": "fencing",
+      "category": "knick",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 350,
+      "handed": false,
+      "ratings": {
+        "防护": 70,
+        "灵活": 84,
+        "透气": 84,
+        "轻量": 86,
+        "合身": 80,
+        "耐用": 78
+      },
+      "spec": "350N · 训练用"
+    },
+    {
+      "productId": "as_pl",
+      "sport": "fencing",
+      "category": "plast",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 800,
+      "handed": true,
+      "ratings": {
+        "防护": 95,
+        "灵活": 85,
+        "透气": 78,
+        "轻量": 80,
+        "合身": 84,
+        "耐用": 90
+      },
+      "spec": "FIE 800N · 左右手版"
+    },
+    {
+      "productId": "uh_pl",
+      "sport": "fencing",
+      "category": "plast",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 350,
+      "handed": true,
+      "ratings": {
+        "防护": 70,
+        "灵活": 86,
+        "透气": 84,
+        "轻量": 88,
+        "合身": 80,
+        "耐用": 78
+      },
+      "spec": "350N · 左右手版"
+    },
+    {
+      "productId": "lp_chest",
+      "sport": "fencing",
+      "category": "chest",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 92,
+        "耐用": 82,
+        "易用": 86,
+        "轻量": 80,
+        "兼容": 84,
+        "性价比": 82
+      },
+      "spec": "硬质护杯 · 按胸围选码"
+    },
+    {
+      "productId": "lp_mask",
+      "sport": "fencing",
+      "category": "mask",
+      "weapons": [
+        "foil"
+      ],
+      "protectionLevelN": 1600,
+      "handed": false,
+      "ratings": {
+        "防护": 96,
+        "视野": 90,
+        "透气": 82,
+        "轻量": 80,
+        "佩戴": 88,
+        "耐用": 88
+      },
+      "spec": "FIE 1600N · 导电护颈"
+    },
+    {
+      "productId": "as_mask",
+      "sport": "fencing",
+      "category": "mask",
+      "weapons": [
+        "foil"
+      ],
+      "protectionLevelN": 1600,
+      "handed": false,
+      "ratings": {
+        "防护": 96,
+        "视野": 84,
+        "透气": 76,
+        "轻量": 74,
+        "佩戴": 84,
+        "耐用": 92
+      },
+      "spec": "FIE 1600N · 导电护颈"
+    },
+    {
+      "productId": "pbt_emask",
+      "sport": "fencing",
+      "category": "mask",
+      "weapons": [
+        "epee"
+      ],
+      "protectionLevelN": 1600,
+      "handed": false,
+      "ratings": {
+        "防护": 96,
+        "视野": 82,
+        "透气": 78,
+        "轻量": 76,
+        "佩戴": 82,
+        "耐用": 90
+      },
+      "spec": "FIE 1600N · 可拆内衬"
+    },
+    {
+      "productId": "lp_smask",
+      "sport": "fencing",
+      "category": "mask",
+      "weapons": [
+        "sabre"
+      ],
+      "protectionLevelN": 1600,
+      "handed": false,
+      "ratings": {
+        "防护": 96,
+        "视野": 86,
+        "透气": 80,
+        "轻量": 78,
+        "佩戴": 86,
+        "耐用": 86
+      },
+      "spec": "FIE 1600N · 导电面罩"
+    },
+    {
+      "productId": "ab_mask",
+      "sport": "fencing",
+      "category": "mask",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": 350,
+      "handed": false,
+      "ratings": {
+        "防护": 72,
+        "视野": 80,
+        "透气": 80,
+        "轻量": 85,
+        "佩戴": 78,
+        "耐用": 76
+      },
+      "spec": "350N · 训练用 · 不导电"
+    },
+    {
+      "productId": "uh_glove",
+      "sport": "fencing",
+      "category": "glove",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": true,
+      "ratings": {
+        "防护": 80,
+        "灵活": 86,
+        "透气": 80,
+        "轻量": 86,
+        "合身": 84,
+        "耐用": 76
+      },
+      "spec": "左右手版 · 皮革掌心"
+    },
+    {
+      "productId": "as_glove",
+      "sport": "fencing",
+      "category": "glove",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": true,
+      "ratings": {
+        "防护": 82,
+        "灵活": 82,
+        "透气": 82,
+        "轻量": 82,
+        "合身": 82,
+        "耐用": 86
+      },
+      "spec": "左右手版 · 可机洗"
+    },
+    {
+      "productId": "lp_foil_p",
+      "sport": "fencing",
+      "category": "weapon",
+      "weapons": [
+        "foil"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "手感": 88,
+        "平衡": 86,
+        "弹性": 84,
+        "耐用": 84,
+        "易维护": 82,
+        "性价比": 76
+      },
+      "spec": "5号剑条 · 枪式握把"
+    },
+    {
+      "productId": "as_foil_f",
+      "sport": "fencing",
+      "category": "weapon",
+      "weapons": [
+        "foil"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "手感": 84,
+        "平衡": 84,
+        "弹性": 82,
+        "耐用": 86,
+        "易维护": 84,
+        "性价比": 80
+      },
+      "spec": "可选剑条号数 · 法式握把"
+    },
+    {
+      "productId": "pbt_epee",
+      "sport": "fencing",
+      "category": "weapon",
+      "weapons": [
+        "epee"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "手感": 82,
+        "平衡": 84,
+        "弹性": 80,
+        "耐用": 86,
+        "易维护": 84,
+        "性价比": 84
+      },
+      "spec": "可选剑条号数 · 法式握把"
+    },
+    {
+      "productId": "lp_sabre",
+      "sport": "fencing",
+      "category": "weapon",
+      "weapons": [
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "手感": 84,
+        "平衡": 86,
+        "弹性": 82,
+        "耐用": 84,
+        "易维护": 84,
+        "性价比": 80
+      },
+      "spec": "佩剑专用握把"
+    },
+    {
+      "productId": "lp_cord",
+      "sport": "fencing",
+      "category": "cord",
+      "weapons": [
+        "foil",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 88,
+        "耐用": 84,
+        "易用": 86,
+        "轻量": 90,
+        "兼容": 90,
+        "性价比": 80
+      },
+      "spec": "两芯插头"
+    },
+    {
+      "productId": "as_cord_e",
+      "sport": "fencing",
+      "category": "cord",
+      "weapons": [
+        "epee"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 88,
+        "耐用": 86,
+        "易用": 86,
+        "轻量": 88,
+        "兼容": 90,
+        "性价比": 82
+      },
+      "spec": "三芯插头"
+    },
+    {
+      "productId": "lp_mcord",
+      "sport": "fencing",
+      "category": "mcord",
+      "weapons": [
+        "foil",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 86,
+        "耐用": 82,
+        "易用": 88,
+        "轻量": 92,
+        "兼容": 88,
+        "性价比": 82
+      },
+      "spec": "鳄鱼夹接口"
+    },
+    {
+      "productId": "as_lame",
+      "sport": "fencing",
+      "category": "lame",
+      "weapons": [
+        "foil"
+      ],
+      "protectionLevelN": null,
+      "handed": true,
+      "ratings": {
+        "防护": 86,
+        "灵活": 80,
+        "透气": 70,
+        "轻量": 78,
+        "合身": 84,
+        "耐用": 80
+      },
+      "spec": "左右手版 · 可水洗"
+    },
+    {
+      "productId": "as_slame",
+      "sport": "fencing",
+      "category": "lame",
+      "weapons": [
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": true,
+      "ratings": {
+        "防护": 86,
+        "灵活": 80,
+        "透气": 70,
+        "轻量": 76,
+        "合身": 84,
+        "耐用": 80
+      },
+      "spec": "左右手版 · 含袖"
+    },
+    {
+      "productId": "lp_cuff",
+      "sport": "fencing",
+      "category": "cuff",
+      "weapons": [
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 86,
+        "耐用": 82,
+        "易用": 84,
+        "轻量": 88,
+        "兼容": 86,
+        "性价比": 82
+      },
+      "spec": "佩剑比赛必需"
+    },
+    {
+      "productId": "ad_dart",
+      "sport": "fencing",
+      "category": "shoe",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "抓地": 90,
+        "稳定": 86,
+        "缓震": 80,
+        "轻量": 82,
+        "包裹": 86,
+        "耐用": 84
+      },
+      "spec": "平底防滑 · 后跟缓冲"
+    },
+    {
+      "productId": "nk_fen",
+      "sport": "fencing",
+      "category": "shoe",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "抓地": 86,
+        "稳定": 82,
+        "缓震": 88,
+        "轻量": 88,
+        "包裹": 84,
+        "耐用": 80
+      },
+      "spec": "轻量 · 气垫缓震"
+    },
+    {
+      "productId": "as_sock",
+      "sport": "fencing",
+      "category": "sock",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 80,
+        "耐用": 78,
+        "易用": 90,
+        "轻量": 90,
+        "兼容": 80,
+        "性价比": 92
+      },
+      "spec": "过膝长度"
+    },
+    {
+      "productId": "lp_bag",
+      "sport": "fencing",
+      "category": "bag",
+      "weapons": [
+        "foil",
+        "epee",
+        "sabre"
+      ],
+      "protectionLevelN": null,
+      "handed": false,
+      "ratings": {
+        "可靠": 84,
+        "耐用": 88,
+        "易用": 82,
+        "轻量": 80,
+        "兼容": 84,
+        "性价比": 78
+      },
+      "spec": "双层 · 可背可拉"
+    },
+    {
+      "productId": "bd1",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "头重",
+      "shaft": "硬",
+      "maxTensionLbs": 28,
+      "style": "进攻",
+      "level": "中高级",
+      "ratings": {
+        "进攻": 96,
+        "速度": 70,
+        "控制": 72,
+        "容错": 62,
+        "耐用": 80,
+        "性价比": 60
+      }
+    },
+    {
+      "productId": "bd2",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "头轻",
+      "shaft": "硬",
+      "maxTensionLbs": 28,
+      "style": "速度",
+      "level": "中高级",
+      "ratings": {
+        "进攻": 70,
+        "速度": 96,
+        "控制": 82,
+        "容错": 66,
+        "耐用": 78,
+        "性价比": 60
+      }
+    },
+    {
+      "productId": "bd3",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "略头重",
+      "shaft": "中",
+      "maxTensionLbs": 30,
+      "style": "均衡偏攻",
+      "level": "中级",
+      "ratings": {
+        "进攻": 86,
+        "速度": 78,
+        "控制": 80,
+        "容错": 74,
+        "耐用": 82,
+        "性价比": 72
+      }
+    },
+    {
+      "productId": "bd4",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "头重",
+      "shaft": "硬",
+      "maxTensionLbs": 30,
+      "style": "进攻",
+      "level": "中高级",
+      "ratings": {
+        "进攻": 94,
+        "速度": 68,
+        "控制": 70,
+        "容错": 60,
+        "耐用": 84,
+        "性价比": 70
+      }
+    },
+    {
+      "productId": "bd8",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "略头重",
+      "shaft": "中",
+      "maxTensionLbs": 28,
+      "style": "均衡偏攻",
+      "level": "中级",
+      "ratings": {
+        "进攻": 88,
+        "速度": 80,
+        "控制": 80,
+        "容错": 76,
+        "耐用": 80,
+        "性价比": 70
+      }
+    },
+    {
+      "productId": "bd9",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "均衡",
+      "shaft": "中",
+      "maxTensionLbs": 28,
+      "style": "均衡控制",
+      "level": "中级",
+      "ratings": {
+        "进攻": 78,
+        "速度": 82,
+        "控制": 94,
+        "容错": 78,
+        "耐用": 82,
+        "性价比": 66
+      }
+    },
+    {
+      "productId": "bd10",
+      "sport": "badminton",
+      "weightClass": "5U",
+      "balance": "头轻",
+      "shaft": "中",
+      "maxTensionLbs": 30,
+      "style": "速度",
+      "level": "中级",
+      "ratings": {
+        "进攻": 68,
+        "速度": 94,
+        "控制": 84,
+        "容错": 76,
+        "耐用": 78,
+        "性价比": 76
+      }
+    },
+    {
+      "productId": "bd11",
+      "sport": "badminton",
+      "weightClass": "5U",
+      "balance": "头轻",
+      "shaft": "中",
+      "maxTensionLbs": 28,
+      "style": "速度",
+      "level": "中级",
+      "ratings": {
+        "进攻": 66,
+        "速度": 95,
+        "控制": 80,
+        "容错": 74,
+        "耐用": 74,
+        "性价比": 72
+      }
+    },
+    {
+      "productId": "bd12",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "均衡",
+      "shaft": "软",
+      "maxTensionLbs": 24,
+      "style": "入门",
+      "level": "入门",
+      "ratings": {
+        "进攻": 60,
+        "速度": 72,
+        "控制": 74,
+        "容错": 95,
+        "耐用": 92,
+        "性价比": 96
+      }
+    },
+    {
+      "productId": "bd13",
+      "sport": "badminton",
+      "weightClass": "4U",
+      "balance": "均衡",
+      "shaft": "中",
+      "maxTensionLbs": 26,
+      "style": "入门进阶",
+      "level": "入门–中级",
+      "ratings": {
+        "进攻": 70,
+        "速度": 76,
+        "控制": 78,
+        "容错": 88,
+        "耐用": 86,
+        "性价比": 92
+      }
+    }
+  ]
+}

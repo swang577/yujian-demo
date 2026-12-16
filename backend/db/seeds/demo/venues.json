@@ -1,0 +1,57 @@
+[
+  {
+    "id": "jiandao",
+    "name": "剑道击剑馆",
+    "sports": [
+      "fencing"
+    ],
+    "district": "徐汇",
+    "distance": "1.2km",
+    "priceLabel": "¥120/小时",
+    "summary": "8条剑道 · 器材租赁 · 导电检测"
+  },
+  {
+    "id": "pudong-sports",
+    "name": "浦东综合体育中心",
+    "sports": [
+      "badminton"
+    ],
+    "district": "浦东",
+    "distance": "5.6km",
+    "priceLabel": "¥60起",
+    "summary": "综合场馆 · 停车方便"
+  },
+  {
+    "id": "jingan-badminton",
+    "name": "静安羽毛球馆",
+    "sports": [
+      "badminton"
+    ],
+    "district": "静安",
+    "distance": "2.1km",
+    "priceLabel": "¥80/小时",
+    "summary": "12片场地 · 穿线服务"
+  },
+  {
+    "id": "xuhui-riverside",
+    "name": "徐汇滨江羽毛球中心",
+    "sports": [
+      "badminton"
+    ],
+    "district": "徐汇",
+    "distance": "3.0km",
+    "priceLabel": "¥70/小时",
+    "summary": "16片场地 · 晚场紧张 · 收拍点"
+  },
+  {
+    "id": "pudong-jianke",
+    "name": "浦东剑客击剑中心",
+    "sports": [
+      "fencing"
+    ],
+    "district": "浦东",
+    "distance": "7.5km",
+    "priceLabel": "¥100/小时",
+    "summary": "6条剑道 · 青少年训练营"
+  }
+]

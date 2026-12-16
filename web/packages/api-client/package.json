@@ -1,0 +1,24 @@
+{
+  "name": "@aiyundong/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./phone": "./src/constants.ts",
+    "./storage": "./src/storage.ts",
+    "./server": "./src/server.ts"
+  },
+  "scripts": {
+    "gen": "node scripts/generate.mjs",
+    "sync-api": "node scripts/sync-api.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openapi-fetch": "^0.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.9.3"
+  }
+}

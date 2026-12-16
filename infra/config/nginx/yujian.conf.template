@@ -1,0 +1,56 @@
+# Filled by the nginx image from API_HOST, MERCHANT_HOST and ADMIN_HOST.
+server_tokens off;
+
+server {
+  listen 80 default_server;
+  return 301 https://$host$request_uri;
+}
+
+server {
+  listen 443 ssl;
+  server_name ${API_HOST};
+  ssl_certificate /etc/nginx/certs/fullchain.pem;
+  ssl_certificate_key /etc/nginx/certs/privkey.pem;
+  client_max_body_size 2m;
+
+  # The backend routes these in every environment. A leaked MOCK_PAY_SECRET would mark orders paid.
+  location ~* ^/v1/(commerce/webhooks|webhooks/payments)/mock { return 404; }
+  location = /openapi.json { return 404; }
+
+  location / {
+    proxy_pass http://backend:8080;
+    proxy_set_header Host $host;
+    # Overwrite, never append: the admin IP allowlist and rate limits trust these.
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+  }
+}
+
+server {
+  listen 443 ssl;
+  server_name ${MERCHANT_HOST};
+  ssl_certificate /etc/nginx/certs/fullchain.pem;
+  ssl_certificate_key /etc/nginx/certs/privkey.pem;
+  location / {
+    proxy_pass http://web-merchant:3000;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+  }
+}
+
+server {
+  listen 443 ssl;
+  server_name ${ADMIN_HOST};
+  ssl_certificate /etc/nginx/certs/fullchain.pem;
+  ssl_certificate_key /etc/nginx/certs/privkey.pem;
+  location / {
+    proxy_pass http://web-admin:3001;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+  }
+}

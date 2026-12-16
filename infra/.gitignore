@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+.env
+.env.*
+config/environments/local.env
+node_modules/
+dist/
+.DS_Store
+
+# Filled-in environment files, certificates and backups stay on the server
+config/environments/*.env
+config/environments/*.env.secret
+backups/

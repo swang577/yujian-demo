@@ -1,0 +1,62 @@
+import type { Locale } from '@aiyundong/ui';
+import { describeError, type Described } from './error-messages';
+
+/** Codes raised by admin actions. Anything else falls back to the sign-in table. */
+const TABLE: Record<string, Record<Locale, [message: string, hint: string]>> = {
+  VALIDATION_FAILED: { 'zh-CN': ['提交的内容不符合要求。', '请检查各字段的格式和长度后重试。'], en: ['The request was refused as invalid.', 'Check the format and length of each field.'] },
+  NOT_FOUND: { 'zh-CN': ['找不到这条记录。', '请核对编号后重试。'], en: ['Record not found.', 'Check the ID and try again.'] },
+  TENANT_NOT_SUBMITTED: { 'zh-CN': ['该商户当前不在待审核状态。', '请刷新页面查看最新状态。'], en: ['This merchant is not awaiting review.', 'Reload to see its current status.'] },
+  USER_NOT_FOUND: { 'zh-CN': ['找不到该用户。', '账号可能已注销。'], en: ['User not found.', 'The account may have been deleted.'] },
+  RATE_LIMITED: { 'zh-CN': ['请求次数超出限制。', '查看手机号或证件每天最多 20 次；请稍后再试。'], en: ['Rate limit reached.', 'Reveals are limited to 20 a day; try later.'] },
+  MODULE_NOT_FOUND: { 'zh-CN': ['未知的功能开关。', '请刷新页面。'], en: ['Unknown feature flag.', 'Reload the page.'] },
+  COUNSEL_REFERENCE_REQUIRED: { 'zh-CN': ['开启真实支付需要法务意见编号。', '请填写法务意见编号后重试。'], en: ['Live payments need a counsel opinion reference.', 'Enter the reference and retry.'] },
+  REFUND_IN_PROGRESS: { 'zh-CN': ['另一笔退款处理中。', '请先核对原退款状态，确认仍在处理中才可按原金额重试。'], en: ['A different refund is pending.', 'Check its status first. Retry the exact original amount only if it is still pending.'] },
+  ORDER_NOT_REFUNDABLE: { 'zh-CN': ['该订单不能退款。', '仅已支付、已履约或部分退款的订单可以退款。'], en: ['This order cannot be refunded.', 'Only paid, fulfilled or partly refunded orders can be.'] },
+  REFUND_AMOUNT_EXCEEDS_REMAINING: { 'zh-CN': ['退款金额超过剩余可退金额。', '请降低金额，或在审计记录中核对已退款项。'], en: ['The amount exceeds what is left to refund.', 'Lower it, or check earlier refunds in the audit log.'] },
+  SCHEMA_VERSION_CONFLICT: { 'zh-CN': ['版本号必须高于当前版本。', '请提高版本号后重试。'], en: ['The version must be higher than the current one.', 'Raise the version number.'] },
+  SPORT_NOT_FOUND: { 'zh-CN': ['未找到该运动项目。', '请刷新页面。'], en: ['Unknown sport.', 'Reload the page.'] },
+  CONFLICT: { 'zh-CN': ['与已有数据冲突。', '编码、版本或标识可能已被使用，已发布的版本不能修改。'], en: ['This conflicts with existing data.', 'The code, version or slug may be taken; published versions cannot change.'] },
+  GEAR_SCHEMA_INVALID: { 'zh-CN': ['规格与该品类的字段定义不匹配。', '请对照已发布的字段定义检查 specs 和 variants。'], en: ['Specs do not match the category schema.', 'Check specs and variants against the published schema.'] },
+  GEAR_PRODUCT_NOT_FOUND: { 'zh-CN': ['找不到该装备。', '请核对产品编号。'], en: ['Product not found.', 'Check the product ID.'] },
+  GEAR_CATEGORY_UNKNOWN: { 'zh-CN': ['找不到该品类。', '请核对品类编号和运动项目。'], en: ['Unknown category.', 'Check the category ID and sport.'] },
+  GEAR_BRAND_UNKNOWN: { 'zh-CN': ['找不到该品牌。', '请核对品牌编号。'], en: ['Unknown brand.', 'Check the brand ID.'] },
+  PIN_LIMIT_EXCEEDED: { 'zh-CN': ['该项目的置顶已达 3 条。', '请先取消一条置顶。'], en: ['This sport already has 3 pins.', 'Unpin one first.'] },
+  ROLE_ASSIGNMENT_FORBIDDEN: { 'zh-CN': ['不能直接授予该角色。', '该角色需要通过其他流程获得。'], en: ['This role cannot be assigned directly.', 'It is granted through another process.'] },
+  EVENT_NOT_FOUND: { 'zh-CN': ['找不到该活动。', '请刷新列表。'], en: ['Event not found.', 'Reload the list.'] },
+  VERSION_CONFLICT: { 'zh-CN': ['内容在你打开后又被修改了。', '请刷新页面，按最新内容重新判断。'], en: ['The text changed after you opened it.', 'Reload and judge the latest version.'] },
+  CLUB_NOT_FOUND: { 'zh-CN': ['找不到该俱乐部。', '请刷新列表。'], en: ['Club not found.', 'Reload the list.'] },
+  VENUE_NOT_FOUND: { 'zh-CN': ['找不到该场馆。', '请刷新列表。'], en: ['Venue not found.', 'Reload the list.'] },
+  TENANT_NOT_VERIFIED: { 'zh-CN': ['该商户未通过认证或已暂停。', '商户恢复认证后才能恢复展示。'], en: ['The merchant is not verified or is suspended.', 'It can be restored once the merchant is verified.'] },
+  MATCH_NOT_FOUND: { 'zh-CN': ['找不到这场成绩。', '请刷新列表。'], en: ['Result not found.', 'Reload the list.'] },
+  MATCH_VOIDED: { 'zh-CN': ['这场成绩已作废。', '请刷新列表。'], en: ['This result was already voided.', 'Reload the list.'] },
+  INVALID_SCORE: { 'zh-CN': ['比分不符合规则或与胜方不一致。', '请核对各局比分和胜方。'], en: ['Impossible score or wrong winner.', 'Check the games and the winner.'] },
+  PLAYER_NOT_ENTERED: { 'zh-CN': ['有选手已不在确认名单中。', '只能作废这场成绩。'], en: ['A player is no longer a confirmed entrant.', 'Void the result instead.'] },
+  REFUND_LINE_REQUIRED: { 'zh-CN': ['该订单有多个可退明细。', '请填写订单明细编号，或退剩余全部金额。'], en: ['This order has several lines with money on them.', 'Enter the order line ID, or refund everything that is left.'] },
+  PAYMENT_PROVIDER_UNAVAILABLE: { 'zh-CN': ['支付渠道暂时不可用。', '请到退款列表查看状态，不要重复发起。'], en: ['The payment provider is unavailable.', 'Check the refund list before doing anything again.'] },
+  PAYMENT_PROVIDER_ERROR: { 'zh-CN': ['支付渠道返回错误。', '请到退款列表查看状态。'], en: ['The payment provider returned an error.', 'Check the refund list.'] },
+  LISTING_EXISTS: { 'zh-CN': ['该规格已经有上架记录。', '请在列表中直接改价或发布。'], en: ['This variant already has a listing.', 'Reprice or publish it in the list.'] },
+  LISTING_NOT_FOUND: { 'zh-CN': ['找不到该商品。', '请刷新列表。'], en: ['Listing not found.', 'Reload the list.'] },
+  LISTING_UNAVAILABLE: { 'zh-CN': ['商品暂不能发布。', '请确认对应装备已在目录中发布。'], en: ['The listing cannot go on sale.', 'Check the gear product is published.'] },
+  STOCK_LOCATION_NOT_FOUND: { 'zh-CN': ['找不到该库存地点。', '请刷新后重新选择。'], en: ['Location not found.', 'Reload and pick again.'] },
+  OUT_OF_STOCK: { 'zh-CN': ['可用库存不足。', '请核对在库与已预占数量。'], en: ['Not enough free stock.', 'Check on-hand and reserved counts.'] },
+  IDEMPOTENCY_KEY_REUSED: { 'zh-CN': ['同一次操作内容已改变。', '请关闭窗口后重新提交。'], en: ['This action changed since it was first sent.', 'Close the window and submit again.'] },
+  FULFILMENT_STATE_INVALID: { 'zh-CN': ['当前状态不能执行此操作。', '请刷新页面查看最新状态。'], en: ['The order is not in a state for this.', 'Reload to see its current status.'] },
+  ORDER_NOT_CANCELLABLE: { 'zh-CN': ['该订单已不能取消。', '请刷新页面。'], en: ['This order can no longer be cancelled.', 'Reload the page.'] },
+  SHOP_ORDER_NOT_FOUND: { 'zh-CN': ['找不到该商城订单。', '请刷新列表。'], en: ['Shop order not found.', 'Reload the list.'] },
+  RETURN_NOT_FOUND: { 'zh-CN': ['找不到该退货单。', '请刷新列表。'], en: ['Return not found.', 'Reload the list.'] },
+  PICKUP_CODE_INVALID: { 'zh-CN': ['取货码不正确。', '请让用户出示订单中的取货码。'], en: ['Wrong pickup code.', 'Ask for the code shown in their order.'] },
+  EXCHANGE_NOT_ALLOWED: { 'zh-CN': ['无法换货。', '可改为退款。'], en: ['The exchange cannot be served.', 'Use refund instead.'] },
+  LEGAL_ENTITY_INCOMPLETE: { 'zh-CN': ['主体资料不完整。', '直接认证需要信用代码、法定代表人、联系电话和对公账户户名。'], en: ['Legal details are incomplete.', 'Verifying needs the credit code, representative, contact mobile and bank name.'] },
+  PHONE_REGION_NOT_SUPPORTED: { 'zh-CN': ['仅支持中国大陆手机号。', '请输入 11 位大陆手机号。'], en: ['Only mainland China numbers are supported.', 'Enter an 11-digit mainland number.'] },
+  TENANT_NOT_FOUND: { 'zh-CN': ['找不到该商户。', '请核对商户编号。'], en: ['Venue not found.', 'Check the tenant ID.'] },
+  STAFF_ALREADY_MEMBER: { 'zh-CN': ['此人已是该场馆成员（角色不同或已停用）。', '请在商户端员工页面修改角色。'], en: ['This person is already a member with another role or is disabled.', 'Change the role in the merchant staff screen.'] },
+  MODULE_NOT_ENABLED: { 'zh-CN': ['相关功能模块未启用。', '请检查模块配置。'], en: ['That module is not enabled.', 'Check the module configuration.'] },
+  INVALID_DATE_RANGE: { 'zh-CN': ['日期范围无效。', '请选择不超过 92 天的区间。'], en: ['Invalid date range.', 'Pick at most 92 days.'] },
+  STRINGING_STATE_INVALID: { 'zh-CN': ['该订单当前不能取消。', '请刷新查看最新状态。'], en: ['This order cannot be cancelled now.', 'Reload to see its status.'] },
+  UPSTREAM_UNAVAILABLE: { 'zh-CN': ['服务没有完成请求。', '结果未知时请先到审计记录核对，再决定是否重试。'], en: ['The service did not complete the request.', 'If unsure of the result, check the audit log before retrying.'] },
+};
+
+export function describeAdminError(code: string, locale: Locale): Described {
+  const hit = TABLE[code]?.[locale];
+  return hit ? { message: hit[0], hint: hit[1] } : describeError(code, locale);
+}

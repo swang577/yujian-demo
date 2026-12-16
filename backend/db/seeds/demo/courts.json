@@ -1,0 +1,402 @@
+[
+  {
+    "id": "jiandao-1",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "1号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-2",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "2号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-3",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "3号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-4",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "4号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-5",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "5号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-6",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "6号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-7",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "7号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "jiandao-8",
+    "venueId": "jiandao",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "8号剑道",
+    "hourlyPriceCny": 120
+  },
+  {
+    "id": "pudong-sports-1",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "1号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-2",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "2号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-3",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "3号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-4",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "4号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-5",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "5号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-6",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "6号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-7",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "7号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "pudong-sports-8",
+    "venueId": "pudong-sports",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "8号场",
+    "hourlyPriceCny": 60
+  },
+  {
+    "id": "jingan-badminton-1",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "1号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-2",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "2号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-3",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "3号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-4",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "4号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-5",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "5号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-6",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "6号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-7",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "7号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-8",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "8号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-9",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "9号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-10",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "10号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-11",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "11号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "jingan-badminton-12",
+    "venueId": "jingan-badminton",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "12号场",
+    "hourlyPriceCny": 80
+  },
+  {
+    "id": "xuhui-riverside-1",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "1号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-2",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "2号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-3",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "3号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-4",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "4号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-5",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "5号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-6",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "6号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-7",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "7号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-8",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "8号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-9",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "9号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-10",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "10号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-11",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "11号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-12",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "12号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-13",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "13号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-14",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "14号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-15",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "15号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "xuhui-riverside-16",
+    "venueId": "xuhui-riverside",
+    "sport": "badminton",
+    "kind": "court",
+    "label": "16号场",
+    "hourlyPriceCny": 70
+  },
+  {
+    "id": "pudong-jianke-1",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "1号剑道",
+    "hourlyPriceCny": 100
+  },
+  {
+    "id": "pudong-jianke-2",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "2号剑道",
+    "hourlyPriceCny": 100
+  },
+  {
+    "id": "pudong-jianke-3",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "3号剑道",
+    "hourlyPriceCny": 100
+  },
+  {
+    "id": "pudong-jianke-4",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "4号剑道",
+    "hourlyPriceCny": 100
+  },
+  {
+    "id": "pudong-jianke-5",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "5号剑道",
+    "hourlyPriceCny": 100
+  },
+  {
+    "id": "pudong-jianke-6",
+    "venueId": "pudong-jianke",
+    "sport": "fencing",
+    "kind": "piste",
+    "label": "6号剑道",
+    "hourlyPriceCny": 100
+  }
+]

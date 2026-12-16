@@ -1,0 +1,316 @@
+[
+  {
+    "id": "f1",
+    "sport": "fencing",
+    "name": "U14 女子花剑 · 华东区",
+    "metric": "积分",
+    "rows": [
+      {
+        "name": "陈一诺",
+        "club": "剑道击剑俱乐部",
+        "region": "上海",
+        "score": 412,
+        "change": "—",
+        "recent": "市锦标赛 冠军"
+      },
+      {
+        "name": "周语桐",
+        "club": "金陵击剑",
+        "region": "南京",
+        "score": 398,
+        "change": "↑1",
+        "recent": "区域赛 亚军"
+      },
+      {
+        "name": "许可欣",
+        "club": "钱塘剑社",
+        "region": "杭州",
+        "score": 371,
+        "change": "↓1",
+        "recent": "区域赛 季军"
+      },
+      {
+        "name": "孙悦",
+        "club": "剑道击剑俱乐部",
+        "region": "上海",
+        "score": 344,
+        "change": "↑2",
+        "recent": "市锦标赛 亚军"
+      },
+      {
+        "name": "顾清",
+        "club": "姑苏击剑",
+        "region": "苏州",
+        "score": 330,
+        "change": "—",
+        "recent": "区域赛 第5"
+      },
+      {
+        "name": "蒋一涵",
+        "club": "钱塘剑社",
+        "region": "杭州",
+        "score": 318,
+        "change": "↓2",
+        "recent": "区域赛 第6"
+      },
+      {
+        "name": "王梓萌",
+        "club": "金陵击剑",
+        "region": "南京",
+        "score": 302,
+        "change": "↑3",
+        "recent": "市赛 季军"
+      },
+      {
+        "name": "刘可",
+        "club": "合肥击剑中心",
+        "region": "合肥",
+        "score": 291,
+        "change": "—",
+        "recent": "区域赛 第8"
+      }
+    ],
+    "highlight": {
+      "rank": 23,
+      "name": "林子涵",
+      "club": "剑道击剑俱乐部",
+      "region": "上海",
+      "score": 186,
+      "change": "↑4",
+      "recent": "市锦标赛 第5"
+    }
+  },
+  {
+    "id": "f2",
+    "sport": "fencing",
+    "name": "U14 男子重剑 · 华东区",
+    "metric": "积分",
+    "rows": [
+      {
+        "name": "张浩然",
+        "club": "剑道击剑俱乐部",
+        "region": "上海",
+        "score": 388,
+        "change": "↑1",
+        "recent": "区域赛 冠军"
+      },
+      {
+        "name": "李沐阳",
+        "club": "金陵击剑",
+        "region": "南京",
+        "score": 372,
+        "change": "↓1",
+        "recent": "区域赛 亚军"
+      },
+      {
+        "name": "陈嘉树",
+        "club": "钱塘剑社",
+        "region": "杭州",
+        "score": 350,
+        "change": "—",
+        "recent": "市赛 冠军"
+      },
+      {
+        "name": "赵晨",
+        "club": "剑道击剑俱乐部",
+        "region": "上海",
+        "score": 333,
+        "change": "↑2",
+        "recent": "市赛 亚军"
+      },
+      {
+        "name": "吴天佑",
+        "club": "姑苏击剑",
+        "region": "苏州",
+        "score": 310,
+        "change": "—",
+        "recent": "区域赛 第5"
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "sport": "badminton",
+    "name": "业余双打积分 · 上海",
+    "metric": "积分",
+    "rows": [
+      {
+        "name": "吴婷 / 李悦",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 920,
+        "change": "—",
+        "recent": "同城赛 冠军"
+      },
+      {
+        "name": "Amy / 王佳",
+        "club": "浦东体育中心",
+        "region": "浦东",
+        "score": 880,
+        "change": "↑2",
+        "recent": "同城赛 亚军"
+      },
+      {
+        "name": "陈晨 / 赵琳",
+        "club": "徐汇羽毛球",
+        "region": "徐汇",
+        "score": 845,
+        "change": "—",
+        "recent": "同城赛 季军"
+      },
+      {
+        "name": "许诺 / 高远",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 812,
+        "change": "↑1",
+        "recent": "积分赛 冠军"
+      },
+      {
+        "name": "孙杰 / 赵磊",
+        "club": "徐汇滨江",
+        "region": "徐汇",
+        "score": 790,
+        "change": "↓1",
+        "recent": "同城赛 8强"
+      },
+      {
+        "name": "周涛 / 钱进",
+        "club": "浦东体育中心",
+        "region": "浦东",
+        "score": 768,
+        "change": "—",
+        "recent": "积分赛 亚军"
+      },
+      {
+        "name": "马丁 / 何川",
+        "club": "徐汇滨江",
+        "region": "徐汇",
+        "score": 741,
+        "change": "↑3",
+        "recent": "积分赛 季军"
+      },
+      {
+        "name": "李响 / 吴迪",
+        "club": "源深羽毛球馆",
+        "region": "浦东",
+        "score": 722,
+        "change": "↓2",
+        "recent": "同城赛 8强"
+      }
+    ],
+    "highlight": {
+      "rank": 42,
+      "name": "林先生 / 王先生",
+      "club": "静安羽毛球馆",
+      "region": "静安",
+      "score": 610,
+      "change": "↑8",
+      "recent": "同城赛 8强"
+    }
+  },
+  {
+    "id": "b2",
+    "sport": "badminton",
+    "name": "业余男单积分 · 上海",
+    "metric": "积分",
+    "rows": [
+      {
+        "name": "高远",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 1040,
+        "change": "—",
+        "recent": "积分赛 冠军"
+      },
+      {
+        "name": "孙杰",
+        "club": "徐汇滨江",
+        "region": "徐汇",
+        "score": 996,
+        "change": "↑1",
+        "recent": "积分赛 亚军"
+      },
+      {
+        "name": "何川",
+        "club": "徐汇滨江",
+        "region": "徐汇",
+        "score": 972,
+        "change": "↓1",
+        "recent": "同城赛 冠军"
+      },
+      {
+        "name": "钱进",
+        "club": "浦东体育中心",
+        "region": "浦东",
+        "score": 931,
+        "change": "—",
+        "recent": "积分赛 季军"
+      },
+      {
+        "name": "李响",
+        "club": "源深羽毛球馆",
+        "region": "浦东",
+        "score": 905,
+        "change": "↑2",
+        "recent": "同城赛 亚军"
+      },
+      {
+        "name": "陈宇",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 884,
+        "change": "—",
+        "recent": "积分赛 第5"
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "sport": "badminton",
+    "name": "U12 青少年 · 上海俱乐部联赛",
+    "metric": "积分",
+    "rows": [
+      {
+        "name": "王子轩",
+        "club": "浦东青少年羽毛球",
+        "region": "浦东",
+        "score": 356,
+        "change": "↑1",
+        "recent": "第2站 冠军"
+      },
+      {
+        "name": "刘一凡",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 341,
+        "change": "↓1",
+        "recent": "第2站 亚军"
+      },
+      {
+        "name": "周可",
+        "club": "徐汇滨江",
+        "region": "徐汇",
+        "score": 322,
+        "change": "—",
+        "recent": "第2站 季军"
+      },
+      {
+        "name": "孙嘉",
+        "club": "浦东青少年羽毛球",
+        "region": "浦东",
+        "score": 305,
+        "change": "↑2",
+        "recent": "第2站 第4"
+      },
+      {
+        "name": "陈思",
+        "club": "静安羽毛球馆",
+        "region": "静安",
+        "score": 290,
+        "change": "—",
+        "recent": "第2站 第5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "@aiyundong/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./brand": "./brand.tsx",
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./eslint.config.mjs": "./eslint.config.mjs",
+    "./security-headers": {
+      "types": "./security-headers.d.ts",
+      "default": "./security-headers.mjs"
+    }
+  },
+  "dependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "react": "^19.2.1",
+    "typescript-eslint": "^8.48.0"
+  }
+}

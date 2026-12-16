@@ -1,0 +1,12 @@
+/* Small additions to demo.css for the live booking screens. */
+.badge.off{background:var(--tile);color:var(--mute)}
+.booking-week{display:flex;gap:8px;justify-content:flex-end;margin-bottom:8px}
+.dstrip button{font:inherit;color:inherit}
+.cgrid a.cs{text-decoration:none}
+.booking-qr{display:block;width:100%;max-width:260px;margin:0 auto;background:#fff}
+.booking-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.booking-note{font-size:13px;color:var(--soft);margin:10px 0 0}
+.booking-ocm{color:inherit;text-decoration:none;min-width:0}
+.pms button:disabled{opacity:.55;cursor:not-allowed}
+.vcard{text-decoration:none;color:inherit}
+.sh h1.booking-h{margin:0;font-size:clamp(28px,3.4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.12}

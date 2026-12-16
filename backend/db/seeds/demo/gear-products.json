@@ -1,0 +1,614 @@
+[
+  {
+    "id": "lp_apex",
+    "sport": "fencing",
+    "category": "jacket",
+    "brand": "Leon Paul",
+    "name": "Apex 800N 比赛服",
+    "priceCny": 2380,
+    "summary": "弹力面料，活动自如，适合进攻型选手"
+  },
+  {
+    "id": "as_eco",
+    "sport": "fencing",
+    "category": "jacket",
+    "brand": "Allstar",
+    "name": "Ecostar FIE 800N 比赛服",
+    "priceCny": 1690,
+    "summary": "做工扎实耐用，略厚，性价比高"
+  },
+  {
+    "id": "pbt_800",
+    "sport": "fencing",
+    "category": "jacket",
+    "brand": "PBT",
+    "name": "FIE 800N 比赛服",
+    "priceCny": 1480,
+    "summary": "版型偏宽松，发育期孩子可留余量"
+  },
+  {
+    "id": "uh_350",
+    "sport": "fencing",
+    "category": "jacket",
+    "brand": "Uhlmann",
+    "name": "350N 训练服",
+    "priceCny": 620,
+    "summary": "轻薄透气，适合日常训练"
+  },
+  {
+    "id": "as_kn",
+    "sport": "fencing",
+    "category": "knick",
+    "brand": "Allstar",
+    "name": "FIE 800N 击剑裤",
+    "priceCny": 980,
+    "summary": "与800N上衣配套，耐磨"
+  },
+  {
+    "id": "uh_kn",
+    "sport": "fencing",
+    "category": "knick",
+    "brand": "Uhlmann",
+    "name": "350N 击剑裤",
+    "priceCny": 420,
+    "summary": "训练用，轻便"
+  },
+  {
+    "id": "as_pl",
+    "sport": "fencing",
+    "category": "plast",
+    "brand": "Allstar",
+    "name": "800N 护衣",
+    "priceCny": 420,
+    "summary": "穿在上衣内，保护持剑侧腋下"
+  },
+  {
+    "id": "uh_pl",
+    "sport": "fencing",
+    "category": "plast",
+    "brand": "Uhlmann",
+    "name": "350N 护衣",
+    "priceCny": 180,
+    "summary": "训练用护衣"
+  },
+  {
+    "id": "lp_chest",
+    "sport": "fencing",
+    "category": "chest",
+    "brand": "Leon Paul",
+    "name": "女子护胸",
+    "priceCny": 280,
+    "summary": "硬质护杯，女子比赛必需"
+  },
+  {
+    "id": "lp_mask",
+    "sport": "fencing",
+    "category": "mask",
+    "brand": "Leon Paul",
+    "name": "FIE 1600N 花剑面罩",
+    "priceCny": 1980,
+    "summary": "视野开阔，佩戴稳定"
+  },
+  {
+    "id": "as_mask",
+    "sport": "fencing",
+    "category": "mask",
+    "brand": "Allstar",
+    "name": "FIE 1600N 花剑面罩",
+    "priceCny": 1380,
+    "summary": "结实耐用，性价比高"
+  },
+  {
+    "id": "pbt_emask",
+    "sport": "fencing",
+    "category": "mask",
+    "brand": "PBT",
+    "name": "FIE 1600N 重剑面罩",
+    "priceCny": 1150,
+    "summary": "重剑比赛用，佩戴稳定"
+  },
+  {
+    "id": "lp_smask",
+    "sport": "fencing",
+    "category": "mask",
+    "brand": "Leon Paul",
+    "name": "FIE 1600N 佩剑面罩",
+    "priceCny": 1680,
+    "summary": "导电面罩，佩剑比赛用"
+  },
+  {
+    "id": "ab_mask",
+    "sport": "fencing",
+    "category": "mask",
+    "brand": "Absolute Fencing",
+    "name": "350N 训练面罩",
+    "priceCny": 460,
+    "summary": "入门训练用，三个剑种通用"
+  },
+  {
+    "id": "uh_glove",
+    "sport": "fencing",
+    "category": "glove",
+    "brand": "Uhlmann",
+    "name": "击剑手套",
+    "priceCny": 260,
+    "summary": "贴合手感好"
+  },
+  {
+    "id": "as_glove",
+    "sport": "fencing",
+    "category": "glove",
+    "brand": "Allstar",
+    "name": "可水洗击剑手套",
+    "priceCny": 320,
+    "summary": "可机洗，更耐用"
+  },
+  {
+    "id": "lp_foil_p",
+    "sport": "fencing",
+    "category": "weapon",
+    "brand": "Leon Paul",
+    "name": "电动花剑（枪式握把）",
+    "priceCny": 980,
+    "summary": "握持稳定、发力集中，适合进阶比赛"
+  },
+  {
+    "id": "as_foil_f",
+    "sport": "fencing",
+    "category": "weapon",
+    "brand": "Allstar",
+    "name": "电动花剑（法式握把）",
+    "priceCny": 860,
+    "summary": "利于练习手指控制，可调整握持距离"
+  },
+  {
+    "id": "pbt_epee",
+    "sport": "fencing",
+    "category": "weapon",
+    "brand": "PBT",
+    "name": "电动重剑（法式握把）",
+    "priceCny": 820,
+    "summary": "入门重剑，结实易维护"
+  },
+  {
+    "id": "lp_sabre",
+    "sport": "fencing",
+    "category": "weapon",
+    "brand": "Leon Paul",
+    "name": "电动佩剑",
+    "priceCny": 900,
+    "summary": "手感轻快，适合入门到进阶"
+  },
+  {
+    "id": "lp_cord",
+    "sport": "fencing",
+    "category": "cord",
+    "brand": "Leon Paul",
+    "name": "花剑/佩剑手线",
+    "priceCny": 160,
+    "summary": "花剑与佩剑使用的手线"
+  },
+  {
+    "id": "as_cord_e",
+    "sport": "fencing",
+    "category": "cord",
+    "brand": "Allstar",
+    "name": "重剑手线（三芯）",
+    "priceCny": 150,
+    "summary": "重剑专用三芯插头"
+  },
+  {
+    "id": "lp_mcord",
+    "sport": "fencing",
+    "category": "mcord",
+    "brand": "Leon Paul",
+    "name": "面罩线",
+    "priceCny": 90,
+    "summary": "连接导电面罩与金属衣"
+  },
+  {
+    "id": "as_lame",
+    "sport": "fencing",
+    "category": "lame",
+    "brand": "Allstar",
+    "name": "花剑金属衣",
+    "priceCny": 980,
+    "summary": "导电层覆盖有效部位"
+  },
+  {
+    "id": "as_slame",
+    "sport": "fencing",
+    "category": "lame",
+    "brand": "Allstar",
+    "name": "佩剑金属衣",
+    "priceCny": 1280,
+    "summary": "含手臂导电区，佩剑专用"
+  },
+  {
+    "id": "lp_cuff",
+    "sport": "fencing",
+    "category": "cuff",
+    "brand": "Leon Paul",
+    "name": "佩剑导电护袖",
+    "priceCny": 260,
+    "summary": "佩剑持剑手导电护袖"
+  },
+  {
+    "id": "ad_dart",
+    "sport": "fencing",
+    "category": "shoe",
+    "brand": "Adidas",
+    "name": "D'Artagnan V 击剑鞋",
+    "priceCny": 1099,
+    "summary": "鞋底抓地好，后跟缓冲"
+  },
+  {
+    "id": "nk_fen",
+    "sport": "fencing",
+    "category": "shoe",
+    "brand": "Nike",
+    "name": "Air Zoom Fencer 击剑鞋",
+    "priceCny": 1199,
+    "summary": "轻量，缓震更好"
+  },
+  {
+    "id": "as_sock",
+    "sport": "fencing",
+    "category": "sock",
+    "brand": "Allstar",
+    "name": "击剑长袜",
+    "priceCny": 80,
+    "summary": "完全覆盖小腿"
+  },
+  {
+    "id": "lp_bag",
+    "sport": "fencing",
+    "category": "bag",
+    "brand": "Leon Paul",
+    "name": "双层剑包",
+    "priceCny": 680,
+    "summary": "可放3到4把剑和全套服装"
+  },
+  {
+    "id": "bd1",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "Astrox 88D Pro",
+    "priceCny": 1780,
+    "summary": "进攻型，适合后场"
+  },
+  {
+    "id": "bd2",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "Nanoflare 1000Z",
+    "priceCny": 1780,
+    "summary": "速度型，挥拍快"
+  },
+  {
+    "id": "bd3",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "李宁",
+    "name": "雷霆 80",
+    "priceCny": 1280,
+    "summary": "均衡偏进攻"
+  },
+  {
+    "id": "bd4",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Victor",
+    "name": "Thruster Ryuga II",
+    "priceCny": 1380,
+    "summary": "头重进攻"
+  },
+  {
+    "id": "bd5",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "AS-50 羽毛球（12只）",
+    "priceCny": 268,
+    "summary": "比赛级鹅毛球"
+  },
+  {
+    "id": "bd6",
+    "sport": "badminton",
+    "category": "鞋",
+    "brand": "Yonex",
+    "name": "Power Cushion 65Z3",
+    "priceCny": 899,
+    "summary": "缓震好，防侧翻"
+  },
+  {
+    "id": "bd7",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Yonex",
+    "name": "BG80 球线",
+    "priceCny": 68,
+    "summary": "击球音色清脆"
+  },
+  {
+    "id": "bd8",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "Astrox 77 Pro",
+    "priceCny": 1480,
+    "summary": "头重均衡，进攻和双打过渡都好用"
+  },
+  {
+    "id": "bd9",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "Arcsaber 11 Pro",
+    "priceCny": 1680,
+    "summary": "均衡控制型，适合前后场轮转"
+  },
+  {
+    "id": "bd10",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Victor",
+    "name": "极速 12 II",
+    "priceCny": 1280,
+    "summary": "头轻速度型，双打前场和防守好"
+  },
+  {
+    "id": "bd11",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "李宁",
+    "name": "风刃 900",
+    "priceCny": 1380,
+    "summary": "超轻速度拍，挥拍快"
+  },
+  {
+    "id": "bd12",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "Muscle Power 29 Light",
+    "priceCny": 399,
+    "summary": "入门经典，容错高、耐打"
+  },
+  {
+    "id": "bd13",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Victor",
+    "name": "神速 12",
+    "priceCny": 580,
+    "summary": "入门到进阶，均衡好上手"
+  },
+  {
+    "id": "bd14",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Yonex",
+    "name": "AS-05 羽毛球（12只）",
+    "priceCny": 138,
+    "summary": "训练级鹅毛球，性价比高"
+  },
+  {
+    "id": "bd15",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "李宁",
+    "name": "A+60 羽毛球（12只）",
+    "priceCny": 88,
+    "summary": "耐打训练球，适合日常约球"
+  },
+  {
+    "id": "bd16",
+    "sport": "badminton",
+    "category": "器材",
+    "brand": "Victor",
+    "name": "大师 1 号（12只）",
+    "priceCny": 158,
+    "summary": "比赛级，飞行稳定"
+  },
+  {
+    "id": "bd17",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Yonex",
+    "name": "BG66 Ultimax 球线",
+    "priceCny": 68,
+    "summary": "细线弹性好，击球有力"
+  },
+  {
+    "id": "bd18",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Yonex",
+    "name": "Aerobite 混合线",
+    "priceCny": 88,
+    "summary": "主线控球、横线耐打"
+  },
+  {
+    "id": "bd19",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "李宁",
+    "name": "No.1 球线",
+    "priceCny": 58,
+    "summary": "弹性和耐打均衡"
+  },
+  {
+    "id": "bd20",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Victor",
+    "name": "VBS-63 球线",
+    "priceCny": 48,
+    "summary": "粗线耐打，适合经常断线的球友"
+  },
+  {
+    "id": "bd21",
+    "sport": "badminton",
+    "category": "鞋",
+    "brand": "Victor",
+    "name": "P9200 III 羽毛球鞋",
+    "priceCny": 799,
+    "summary": "包裹稳，宽脚型友好"
+  },
+  {
+    "id": "bd22",
+    "sport": "badminton",
+    "category": "鞋",
+    "brand": "Mizuno",
+    "name": "Wave Claw 3",
+    "priceCny": 899,
+    "summary": "轻量启动快，适合双打前场"
+  },
+  {
+    "id": "bd23",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Yonex",
+    "name": "Pro 六支装拍包",
+    "priceCny": 599,
+    "summary": "独立鞋仓，容量大"
+  },
+  {
+    "id": "bd24",
+    "sport": "badminton",
+    "category": "配件",
+    "brand": "Yonex",
+    "name": "AC102 手胶（3条）",
+    "priceCny": 39,
+    "summary": "吸汗防滑，建议每月更换"
+  },
+  {
+    "id": "bd25",
+    "sport": "badminton",
+    "category": "服装",
+    "brand": "Yonex",
+    "name": "比赛服上衣",
+    "priceCny": 299,
+    "summary": "速干透气"
+  },
+  {
+    "id": "bd26",
+    "sport": "badminton",
+    "category": "护具",
+    "brand": "McDavid",
+    "name": "419 护膝",
+    "priceCny": 229,
+    "summary": "减少急停和跳杀对膝盖的冲击"
+  },
+  {
+    "id": "gn1",
+    "sport": "general",
+    "category": "恢复",
+    "brand": "Theragun",
+    "name": "Prime 筋膜枪",
+    "priceCny": 2299,
+    "summary": "运动后放松"
+  },
+  {
+    "id": "gn2",
+    "sport": "general",
+    "category": "智能",
+    "brand": "Polar",
+    "name": "H10 心率带",
+    "priceCny": 699,
+    "summary": "精准心率"
+  },
+  {
+    "id": "gn3",
+    "sport": "general",
+    "category": "智能",
+    "brand": "华为",
+    "name": "Watch GT 5",
+    "priceCny": 1488,
+    "summary": "多运动手表"
+  },
+  {
+    "id": "gn4",
+    "sport": "general",
+    "category": "营养",
+    "brand": "Myprotein",
+    "name": "乳清蛋白 2.5kg",
+    "priceCny": 399,
+    "summary": "训练后补充"
+  },
+  {
+    "id": "gn5",
+    "sport": "general",
+    "category": "营养",
+    "brand": "GU",
+    "name": "Energy Gel（24支）",
+    "priceCny": 288,
+    "summary": "长距离补给"
+  },
+  {
+    "id": "gn6",
+    "sport": "general",
+    "category": "服装",
+    "brand": "Nike",
+    "name": "Pro 压缩衣",
+    "priceCny": 299,
+    "summary": "跑步、篮球、足球通用"
+  },
+  {
+    "id": "gn7",
+    "sport": "general",
+    "category": "服装",
+    "brand": "Under Armour",
+    "name": "HeatGear 压缩裤",
+    "priceCny": 329,
+    "summary": "速干透气"
+  },
+  {
+    "id": "gn8",
+    "sport": "general",
+    "category": "配件",
+    "brand": "Adidas",
+    "name": "Tiro 运动背包",
+    "priceCny": 299,
+    "summary": "多项目通用"
+  },
+  {
+    "id": "gn9",
+    "sport": "general",
+    "category": "护具",
+    "brand": "McDavid",
+    "name": "护膝",
+    "priceCny": 259,
+    "summary": "篮球、羽毛球、跑步通用"
+  },
+  {
+    "id": "gn10",
+    "sport": "general",
+    "category": "服装",
+    "brand": "Lululemon",
+    "name": "Metal Vent Tech 短袖",
+    "priceCny": 490,
+    "summary": "速干"
+  },
+  {
+    "id": "gn11",
+    "sport": "general",
+    "category": "服装",
+    "brand": "Nike",
+    "name": "Dri-FIT 运动袜（3双）",
+    "priceCny": 129,
+    "summary": "通用"
+  },
+  {
+    "id": "gn12",
+    "sport": "general",
+    "category": "恢复",
+    "brand": "Hyperice",
+    "name": "Normatec Go 腿部恢复",
+    "priceCny": 2399,
+    "summary": "压力恢复"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "event-1",
+    "month": "12",
+    "day": "21",
+    "sport": "badminton",
+    "name": "静安羽毛球馆 周末积分赛",
+    "level": "业余 · 3–4级",
+    "venue": "静安羽毛球馆",
+    "status": "报名中",
+    "badge": ""
+  },
+  {
+    "id": "event-2",
+    "month": "01",
+    "day": "05",
+    "sport": "badminton",
+    "name": "同城业余双打赛",
+    "level": "业余 · 中级",
+    "venue": "静安羽毛球馆",
+    "status": "报名中",
+    "badge": ""
+  },
+  {
+    "id": "event-3",
+    "month": "01",
+    "day": "09",
+    "sport": "fencing",
+    "name": "华东青少年击剑公开赛 U14 女子花剑",
+    "level": "青少年 · 区域级",
+    "venue": "浦东综合体育中心",
+    "status": "已报名",
+    "badge": "A"
+  },
+  {
+    "id": "event-4",
+    "month": "01",
+    "day": "12",
+    "sport": "badminton",
+    "name": "上海青少年羽毛球俱乐部联赛 U12",
+    "level": "青少年 · 俱乐部级",
+    "venue": "浦东综合体育中心",
+    "status": "报名中",
+    "badge": ""
+  },
+  {
+    "id": "event-5",
+    "month": "01",
+    "day": "18",
+    "sport": "fencing",
+    "name": "剑道击剑馆 季度内部积分赛",
+    "level": "青少年 · 俱乐部级",
+    "venue": "剑道击剑馆",
+    "status": "报名中",
+    "badge": ""
+  },
+  {
+    "id": "event-6",
+    "month": "02",
+    "day": "22",
+    "sport": "fencing",
+    "name": "上海市青少年击剑锦标赛 U12/U14",
+    "level": "青少年 · 市级",
+    "venue": "浦东综合体育中心",
+    "status": "即将开放",
+    "badge": ""
+  },
+  {
+    "id": "event-7",
+    "month": "03",
+    "day": "01",
+    "sport": "badminton",
+    "name": "家庭混双趣味赛",
+    "level": "业余 · 亲子",
+    "venue": "徐汇滨江羽毛球中心",
+    "status": "即将开放",
+    "badge": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "author": "王女士",
+    "authorTitle": "花剑家长 · 孩子练剑2年",
+    "sport": "fencing",
+    "kind": "经验",
+    "body": "孩子第一次参加区赛前，用平台的合规检查过了一遍，发现护胸、800N比赛服都没有，幸好提前两周发现。检录的时候一次通过。",
+    "productId": "lp_chest",
+    "likes": 326,
+    "comments": 48
+  },
+  {
+    "author": "Amy",
+    "authorTitle": "羽毛球 · 业余 · 打球3年",
+    "sport": "badminton",
+    "kind": "提问",
+    "body": "双打一般打前场，4U和3U的拍子应该选哪个？平时打24磅。",
+    "productId": "bd2",
+    "likes": 87,
+    "comments": 31
+  },
+  {
+    "author": "陈斌",
+    "authorTitle": "认证教练 · 前省队",
+    "sport": "badminton",
+    "kind": "攻略",
+    "body": "业余球友最常见的问题是磅数拉太高。3 级以下建议 24–26 磅，磅数高了不是更有力，而是更容易伤手腕。",
+    "productId": "bd7",
+    "likes": 468,
+    "comments": 57
+  },
+  {
+    "author": "小周",
+    "authorTitle": "业余 3 级 · 打球 4 年",
+    "sport": "badminton",
+    "kind": "晒单",
+    "body": "用平台的选拍测试换了 Astrox 77 Pro，比之前的头重拍轻松很多，双打轮转跟得上了。",
+    "productId": "bd8",
+    "likes": 236,
+    "comments": 34
+  },
+  {
+    "author": "刘妈妈",
+    "authorTitle": "孩子练羽毛球 1 年",
+    "sport": "badminton",
+    "kind": "经验",
+    "body": "给孩子买拍子别买成人的 4U 进攻拍，太重。教练推荐了 5U 头轻拍，动作很快就标准了。",
+    "productId": "bd10",
+    "likes": 151,
+    "comments": 22
+  },
+  {
+    "author": "陈立",
+    "authorTitle": "认证教练 · 花剑",
+    "sport": "fencing",
+    "kind": "攻略",
+    "body": "比赛前一周一定做导电检测。金属衣局部失效，击中也会判无效，检录时才发现就来不及了。",
+    "productId": "lp_cord",
+    "likes": 389,
+    "comments": 41
+  }
+]

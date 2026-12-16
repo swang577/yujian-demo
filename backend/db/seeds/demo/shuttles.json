@@ -1,0 +1,34 @@
+[
+  {
+    "id": "bd5",
+    "brand": "Yonex",
+    "name": "AS-50 羽毛球（12只）",
+    "priceCny": 268,
+    "grade": "比赛级",
+    "summary": "比赛级鹅毛球"
+  },
+  {
+    "id": "bd14",
+    "brand": "Yonex",
+    "name": "AS-05 羽毛球（12只）",
+    "priceCny": 138,
+    "grade": "训练级",
+    "summary": "训练级鹅毛球，性价比高"
+  },
+  {
+    "id": "bd15",
+    "brand": "李宁",
+    "name": "A+60 羽毛球（12只）",
+    "priceCny": 88,
+    "grade": "训练级",
+    "summary": "耐打训练球，适合日常约球"
+  },
+  {
+    "id": "bd16",
+    "brand": "Victor",
+    "name": "大师 1 号（12只）",
+    "priceCny": 158,
+    "grade": "比赛级",
+    "summary": "比赛级，飞行稳定"
+  }
+]

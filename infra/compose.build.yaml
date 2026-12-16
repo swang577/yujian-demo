@@ -1,0 +1,21 @@
+services:
+  backend:
+    pull_policy: build
+    build:
+      context: ${BACKEND_DIR:-../backend}
+      dockerfile: Dockerfile
+  backend-migrate:
+    pull_policy: build
+    build:
+      context: ${BACKEND_DIR:-../backend}
+      dockerfile: Dockerfile
+  web-merchant:
+    pull_policy: build
+    build:
+      context: ${WEB_DIR:-../web}
+      dockerfile: ${WEB_MERCHANT_DOCKERFILE:-apps/merchant/Dockerfile}
+  web-admin:
+    pull_policy: build
+    build:
+      context: ${WEB_DIR:-../web}
+      dockerfile: ${WEB_ADMIN_DOCKERFILE:-apps/admin/Dockerfile}
